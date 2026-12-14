@@ -1,0 +1,7 @@
+Solar_Arowana.png
+size:486,230
+filter:Linear,Linear
+pma:true
+Solar_Arowana
+bounds:2,2,482,226
+offsets:15,143,512,512

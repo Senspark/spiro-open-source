@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e8cbbabaee847cdb571a695997881fb, type: 3}
+  m_Name: MonthlyChallengeBadgeConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Spiro.Quest.MonthlyChallengeBadgeConfig
+  entries:
+  - month: 1
+    activeSprite: {fileID: 21300000, guid: 9b8589c5c59d24e4187294c11ee83554, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 207e1e941eefc4379a5200ada0869b1d, type: 3}
+    title: quest_month_1
+    desc: quest_monthly_goal_desc
+  - month: 2
+    activeSprite: {fileID: 21300000, guid: 737f75eccfdfe4c5086b52ec2f0d5299, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: c7da30b8906934c07adaba40e4868614, type: 3}
+    title: quest_month_2
+    desc: quest_monthly_goal_desc
+  - month: 3
+    activeSprite: {fileID: 21300000, guid: 3b9f2524f25974925986642e78637167, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 3b0826d3b630342fda87c7d724e073df, type: 3}
+    title: quest_month_3
+    desc: quest_monthly_goal_desc
+  - month: 4
+    activeSprite: {fileID: 21300000, guid: eef082f6769e9414cbc495710e57993e, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 147fe9245fc344adfb3bd01d96bd164e, type: 3}
+    title: quest_month_4
+    desc: quest_monthly_goal_desc
+  - month: 5
+    activeSprite: {fileID: 21300000, guid: 9d5f8c21fa65a465ba227ebaf95545f4, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: c357e3ad52c3a4adb87648945312a3e8, type: 3}
+    title: quest_month_5
+    desc: quest_monthly_goal_desc
+  - month: 6
+    activeSprite: {fileID: 21300000, guid: 9ca30552807d44b95a185508c0de3458, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 31437ddf21fb84dd2b6915c35b1c0be6, type: 3}
+    title: quest_month_6
+    desc: quest_monthly_goal_desc
+  - month: 7
+    activeSprite: {fileID: 21300000, guid: bd45ffa1f0e284eddab084393f4d69b3, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 56315596d2ba142d1ac2d4ba75a5326d, type: 3}
+    title: quest_month_7
+    desc: quest_monthly_goal_desc
+  - month: 8
+    activeSprite: {fileID: 21300000, guid: feebf1e54dbb8414383e504f1ea41e3d, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 01b2737fe1f754e05ae8b1555aea48ad, type: 3}
+    title: quest_month_8
+    desc: quest_monthly_goal_desc
+  - month: 9
+    activeSprite: {fileID: 21300000, guid: fd593d8bcefe644d8a586d7c48e932ab, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: dabd56d95ce664930864e8a6dfe64c09, type: 3}
+    title: quest_month_9
+    desc: quest_monthly_goal_desc
+  - month: 10
+    activeSprite: {fileID: 21300000, guid: 588d3a8a453dc4856b31cdf7cb9db8ee, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: d6b4df4682ff448ad9f93ba559a69fa9, type: 3}
+    title: quest_month_10
+    desc: quest_monthly_goal_desc
+  - month: 11
+    activeSprite: {fileID: 21300000, guid: 154eed3362c054549b54743070189082, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 12c697eb6a032446bb31a4a4b7d2672c, type: 3}
+    title: quest_month_11
+    desc: quest_monthly_goal_desc
+  - month: 12
+    activeSprite: {fileID: 21300000, guid: 01f071b78fe314ed1a3fae7b8098d196, type: 3}
+    inactiveSprite: {fileID: 21300000, guid: 5d950dfb2603442948b6dd0b1d118f98, type: 3}
+    title: quest_month_12
+    desc: quest_monthly_goal_desc
+  lockedBadgeSprite: {fileID: 21300000, guid: 5956a2cf813df483aa1f00b017bf342e, type: 3}

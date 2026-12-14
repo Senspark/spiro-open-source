@@ -1,0 +1,7 @@
+Crystal_Jelly_Fish.png
+size:288,365
+filter:Linear,Linear
+pma:true
+Crystal_Jelly_Fish
+bounds:2,2,284,361
+offsets:50,12,384,384

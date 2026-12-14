@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.health.READ_STEPS" />
+    <uses-permission android:name="android.permission.health.READ_ACTIVE_CALORIES_BURNED" />
+    <uses-permission android:name="android.permission.health.WRITE_ACTIVE_CALORIES_BURNED" />
+
+    <queries>
+        <package android:name="com.google.android.apps.healthdata" />
+    </queries>
+
+    <application android:usesCleartextTraffic="true" tools:replace="android:usesCleartextTraffic">
+        <service
+            android:name="network.spiro.MusicForegroundService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="false" />
+
+        <service
+            android:name="network.spiro.StepCounterService"
+            android:foregroundServiceType="health"
+            android:exported="false" />
+
+        <!-- Remove AppLovin orientation lock to pass Play Console large-screen checks -->
+        <activity android:name="com.applovin.adview.AppLovinFullscreenActivity" android:screenOrientation="unspecified" tools:replace="android:screenOrientation" />
+
+        <activity
+            android:name="network.spiro.HealthConnectPermissionActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <activity
+            android:name="network.spiro.SpiroActivity"
+            android:theme="@style/BaseUnityGameActivityTheme"
+            android:resizeableActivity="true"
+            android:screenOrientation="fullUser"
+            tools:replace="android:screenOrientation"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+            <meta-data android:name="android.max_aspect" android:value="2.4" />
+        </activity>
+
+        <activity-alias
+            android:name="ViewPermissionUsageActivity"
+            android:exported="true"
+            android:targetActivity="network.spiro.SpiroActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+            </intent-filter>
+        </activity-alias>
+
+        <!--
+          AppLovin MAX's Mediation/Creative Debugger activities (declared by the applovin-sdk AAR
+          with no noHistory) survive in our task after the process is killed in the background.
+          On relaunch Android recreates the top debugger activity from the saved task, but its
+          backing data died with the process, so it NPEs in onCreate before it can rebuild state
+          (Crashlytics: "Unable to start activity ... MaxDebuggerAxonEventsListActivity" ->
+          NullPointerException on List.isEmpty()). noHistory finishes each of these screens as soon
+          as it's not visible, so none of them can ever be present for Android to restore.
+          Trade-off: Back inside the debugger exits to the game instead of the previous debugger
+          screen — acceptable for a diagnostic-only tool. See docs/ads.md.
+        -->
+        <activity android:name="com.applovin.mediation.MaxDebuggerActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerDetailActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.mediation.MaxDebuggerAxonEventsListActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.creative.MaxCreativeDebuggerActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+        <activity android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity" android:noHistory="true" android:excludeFromRecents="true" tools:node="merge" />
+
+        <!--
+          Google Play Billing's ProxyBillingActivity (declared by the billing AAR with no protection)
+          NPEs in onCreate if it's ever started with savedInstanceState == null and an Intent
+          missing the BUY_INTENT extra (billing 8.3.0's onCreate assigns pendingIntent = null in
+          that case and still calls pendingIntent.getIntentSender() unconditionally). Crashlytics:
+          ProxyBillingActivity.onCreate -> NullPointerException on PendingIntent.getIntentSender().
+          8.3.0 is the latest release, so there is no library upgrade that fixes it.
+
+          This exact signature is also widely reported industry-wide as a likely-benign artifact of
+          Google's automated app-review/pre-launch testing starting the activity directly (not a
+          real user path) - finishOnTaskLaunch does NOT address that case. What it does address:
+          the user backgrounds the app mid-purchase, the process is killed, and ProxyBillingActivity
+          is still sitting in our task when they relaunch from the launcher - finishOnTaskLaunch
+          discards that stale instance so there's nothing for Android to restore. Keep it either
+          way (never touches a real purchase in progress); see docs/subscription.md for the full
+          writeup and how to tell which case is actually in Crashlytics before chasing this further.
+
+          Do NOT use noHistory here (unlike the AppLovin activities above): it would finish the
+          activity as soon as Play's purchase sheet covers it, and ProxyBillingActivity.onDestroy
+          would then broadcast USER_CANCELED for every purchase.
+        -->
+        <activity android:name="com.android.billingclient.api.ProxyBillingActivity" android:finishOnTaskLaunch="true" tools:node="merge" />
+        <activity android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:finishOnTaskLaunch="true" tools:node="merge" />
+    </application>
+</manifest>

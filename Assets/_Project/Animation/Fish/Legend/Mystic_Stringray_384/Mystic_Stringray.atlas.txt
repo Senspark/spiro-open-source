@@ -1,0 +1,7 @@
+Mystic_Stringray.png
+size:356,329
+filter:Linear,Linear
+pma:true
+Mystic_Stringray
+bounds:2,2,352,325
+offsets:16,30,384,384

@@ -1,0 +1,229 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf7b7a34b611f4a158b9fc6e981a37c6, type: 3}
+  m_Name: SpineConfig
+  m_EditorClassIdentifier: 
+  fishTankIcon: {fileID: 21300000, guid: 6d81c931d82f846ab8c769a73611f9ae, type: 3}
+  entries:
+  - name: glass_butterfly_fish
+    spine: {fileID: 11400000, guid: 8336361a849f24b3aba442c08f16f888, type: 2}
+    sprite: {fileID: 21300000, guid: 03edc4898490d487e8276b1a5d3c7992, type: 3}
+  - name: golden_leaf_tetra
+    spine: {fileID: 11400000, guid: 9892e95ec62474f91b9345d2d5384526, type: 2}
+    sprite: {fileID: 21300000, guid: bdeb840893ca74dff8b97b020312f4d2, type: 3}
+  - name: jade_puffer
+    spine: {fileID: 11400000, guid: 0080aa5bf45104875ba95f1cbc2aaa72, type: 2}
+    sprite: {fileID: 21300000, guid: c193bfef7e5cb47b1a7085e0fb57efce, type: 3}
+  - name: lotus_carp
+    spine: {fileID: 11400000, guid: f3b067c539e2e42479acc4652fb61162, type: 2}
+    sprite: {fileID: 21300000, guid: f7649f3089b85417d86d940c1fc53b44, type: 3}
+  - name: luminious_seahorse
+    spine: {fileID: 11400000, guid: 393913016f0ed49a7986efff4371403c, type: 2}
+    sprite: {fileID: 21300000, guid: 92e6d84c65d61483dbaed6d16919e506, type: 3}
+  - name: moonlight_arowana
+    spine: {fileID: 11400000, guid: 3ba748a4d03c34eb4bf546231b465c41, type: 2}
+    sprite: {fileID: 21300000, guid: f54d58d3b39414b6aaccd2c225ce7157, type: 3}
+  - name: sakura_medaka
+    spine: {fileID: 11400000, guid: b0b6016b1045c4dc3a55f87c690aaebc, type: 2}
+    sprite: {fileID: 21300000, guid: b21b0dda0d3e44f708063a6e7ed06902, type: 3}
+  - name: spirit_catfish
+    spine: {fileID: 11400000, guid: 16efbbec779344be5966c2c7224d169e, type: 2}
+    sprite: {fileID: 21300000, guid: 61b6b044a8c8949a8826a5071f92495b, type: 3}
+  - name: sunscle_guppy
+    spine: {fileID: 11400000, guid: 3050e0d6d24604bbb9995bfa1759984e, type: 2}
+    sprite: {fileID: 21300000, guid: a711a34fe895348b68f9f97a313d31cb, type: 3}
+  - name: twilight_angelfish
+    spine: {fileID: 11400000, guid: d6bc65ee00e07439da71d761e47bc789, type: 2}
+    sprite: {fileID: 21300000, guid: 8a08973a5651e421d9a64583b59ef084, type: 3}
+  - name: fish1
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 27e40a672730745f0a5ef8f08744f6e3, type: 3}
+  - name: fish2
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 32e7106e8d9be4c7db16e7ac35a49400, type: 3}
+  - name: fish3
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 69d200a0ff1af4faf99603a92e7c6b73, type: 3}
+  - name: fish4
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 73c2f10f23c9647ba9077946df50b030, type: 3}
+  - name: fish5
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 44b214eb28088429c9dec8bf207c1f61, type: 3}
+  - name: fish6
+    spine: {fileID: 11400000, guid: d6825f43f88bd4293a28abc6552f5f47, type: 2}
+    sprite: {fileID: 21300000, guid: 81f140333d64b4db586bb50c5335f201, type: 3}
+  - name: aurora_gourami
+    spine: {fileID: 11400000, guid: be40945d9145a4f629577eedfb069222, type: 2}
+    sprite: {fileID: 21300000, guid: fe471649bf45d4474bca25e9c07dac41, type: 3}
+  - name: celestial_betta
+    spine: {fileID: 11400000, guid: 1e7fdd6dd43e445498b06a0315ac248a, type: 2}
+    sprite: {fileID: 21300000, guid: d8be256d3519b44448f684ffb86cb13b, type: 3}
+  - name: crystal_jelly_fish
+    spine: {fileID: 11400000, guid: e0ac34f76d6384350a31201a79ac95cd, type: 2}
+    sprite: {fileID: 21300000, guid: 68b6872cb27124db7940fcabce927ce5, type: 3}
+  - name: crystal_shrimp
+    spine: {fileID: 11400000, guid: 948ad3e385ce245ddbd2ae756bdab70c, type: 2}
+    sprite: {fileID: 21300000, guid: 72e321ff14ca54cc0938253eb3856ce5, type: 3}
+  - name: golden_butterfly_fish
+    spine: {fileID: 11400000, guid: 291a7a524a08748ce8ec9ced2da29a9e, type: 2}
+    sprite: {fileID: 21300000, guid: 714fe0c87184e4d0caa1fa767ccb9f6f, type: 3}
+  - name: koi_of_the_four
+    spine: {fileID: 11400000, guid: 5481d4b311c4a47e1a91523132e61bcf, type: 2}
+    sprite: {fileID: 21300000, guid: e0c0dd765acab4574806afd70307d03d, type: 3}
+  - name: mystic_stingray
+    spine: {fileID: 11400000, guid: b30592ca71d4940379e2fd5d258934de, type: 2}
+    sprite: {fileID: 21300000, guid: b473e3a4ba42a403cbc3c12de9e0202b, type: 3}
+  - name: obsidian_lion_fish
+    spine: {fileID: 11400000, guid: 14e1296678d8d4a2c94b60af049da1c5, type: 2}
+    sprite: {fileID: 21300000, guid: 17688f606a6334fc48c63a0b1e80a2f5, type: 3}
+  - name: pearl_lantern_fish
+    spine: {fileID: 11400000, guid: c2cd24571418546239134e0b3393dfcc, type: 2}
+    sprite: {fileID: 21300000, guid: 52979e0f016ea4438b3279d1d485da8e, type: 3}
+  - name: rainbow_discus
+    spine: {fileID: 11400000, guid: e0f5d74168f894fe9b24f0b1a7416a2b, type: 2}
+    sprite: {fileID: 21300000, guid: bd213440018394ca4a6b2fd1d81b0ef2, type: 3}
+  - name: wisper_eel
+    spine: {fileID: 11400000, guid: 6c2b8fe5391004872b15ade3f3bcb66a, type: 2}
+    sprite: {fileID: 21300000, guid: aecfc31fd332144ebbe309f59ca2ec34, type: 3}
+  - name: crystal_lotus_jellyfish
+    spine: {fileID: 11400000, guid: c35671d2f58bc4c1e8ad4b7c406c3b80, type: 2}
+    sprite: {fileID: 21300000, guid: db731b16ab5ca4c6aa0fe7e5436648a3, type: 3}
+  - name: dragon_carp
+    spine: {fileID: 11400000, guid: e264e834484584125a30dc9a055e4d50, type: 2}
+    sprite: {fileID: 21300000, guid: 405d5417dadd84dec87bc00d32be3cb4, type: 3}
+  - name: ice_crystal_betta
+    spine: {fileID: 11400000, guid: f6b68b8e1cf01487d9a92d9883c1e173, type: 2}
+    sprite: {fileID: 21300000, guid: b7d863a88c6a34510b426567fc808e27, type: 3}
+  - name: mythic_kirin_fish
+    spine: {fileID: 11400000, guid: 27d2b4bd9bdd94b1698b380fae68e936, type: 2}
+    sprite: {fileID: 21300000, guid: 52237bd5e2e894ebeb911949c3b47649, type: 3}
+  - name: nebula_discus
+    spine: {fileID: 11400000, guid: 0eb3995a7352a4dbd9d2043a0aba4679, type: 2}
+    sprite: {fileID: 21300000, guid: 4aee30ad2eecd41c19d3dd0f6460185a, type: 3}
+  - name: phoenix_koi
+    spine: {fileID: 11400000, guid: 6d9fe7b4771bd43f283945b448d5d599, type: 2}
+    sprite: {fileID: 21300000, guid: c936de79dd71d451ea1e29b7495c0e48, type: 3}
+  - name: solar_arowana
+    spine: {fileID: 11400000, guid: 787f00e62fd03421dac79d467520ab60, type: 2}
+    sprite: {fileID: 21300000, guid: 304fc051975ac479e8a1f744b8ab5ed0, type: 3}
+  - name: thunder_eel
+    spine: {fileID: 11400000, guid: 9fca555f9eb2b405b8d1d1528a51b74c, type: 2}
+    sprite: {fileID: 21300000, guid: 33918b797279b4837a44dc58ec3dd86a, type: 3}
+  - name: void_ray
+    spine: {fileID: 11400000, guid: 585a5e32881824b5eb6d1590ded61672, type: 2}
+    sprite: {fileID: 21300000, guid: 9aab2405fad844995abdbd02344e1e04, type: 3}
+  - name: boulder_coral
+    spine: {fileID: 11400000, guid: c351163446ab94cfdabdcf0c0a29f056, type: 2}
+    sprite: {fileID: 21300000, guid: 68de4ac9f8e404bcaaf04c819c02f52b, type: 3}
+  - name: brain_coral
+    spine: {fileID: 11400000, guid: c168c7f6d1a9041b4b130c491d594f51, type: 2}
+    sprite: {fileID: 21300000, guid: 12bec4186de534e18926e96b4cb17205, type: 3}
+  - name: branch_coral
+    spine: {fileID: 11400000, guid: 14b5bb319f5484ca4a962cbf373275c5, type: 2}
+    sprite: {fileID: 21300000, guid: 4b171bbb44d29425fa79c3a8650518cc, type: 3}
+  - name: bush_coral
+    spine: {fileID: 11400000, guid: d20b1be455c4448dfb3199286b7f23f9, type: 2}
+    sprite: {fileID: 21300000, guid: cca54b350263e4c7ba526ca64c96ace0, type: 3}
+  - name: cluster_coral
+    spine: {fileID: 11400000, guid: 9b1d971b20acb4d39bce434d6f57107f, type: 2}
+    sprite: {fileID: 21300000, guid: 804aa554ea2cb4aae866eeb0b63da423, type: 3}
+  - name: fan_coral
+    spine: {fileID: 11400000, guid: 3f98bce1dc55341e89a5b5d44c4b8144, type: 2}
+    sprite: {fileID: 21300000, guid: fbb12d0e752be47b7800c54136c2f494, type: 3}
+  - name: finger_coral
+    spine: {fileID: 11400000, guid: 975c714e9b5a34e5ab1067a5a1b002fc, type: 2}
+    sprite: {fileID: 21300000, guid: 92fbcab002a0a44979849608aa9bc26d, type: 3}
+  - name: lace_coral
+    spine: {fileID: 11400000, guid: ff35ab0026d234335a50c6a21bf79e0e, type: 2}
+    sprite: {fileID: 21300000, guid: 2fccaaae05dea4e499fd056f570adbdb, type: 3}
+  - name: plate_coral
+    spine: {fileID: 11400000, guid: c91cb577f89224117b444601f3483243, type: 2}
+    sprite: {fileID: 21300000, guid: 5fd381ed1722e4dfc8c5e5ab1dc05c4b, type: 3}
+  - name: tube_coral
+    spine: {fileID: 11400000, guid: 9ec339d4faa384a0bb73c440bfd3665c, type: 2}
+    sprite: {fileID: 21300000, guid: 132a4bd3cbb7a44cbb855a2f6ca64889, type: 3}
+  - name: aquatic_stone_gate
+    spine: {fileID: 11400000, guid: 9aa64b6c28e084e78910061fcf034f01, type: 2}
+    sprite: {fileID: 21300000, guid: 5d5b075102aab42c796891c0c3e3c039, type: 3}
+  - name: fish_house
+    spine: {fileID: 11400000, guid: 7ad5e8847f3084d0d9183644043eec6f, type: 2}
+    sprite: {fileID: 21300000, guid: b7ce35d62835440a99c7ff63ef9254ee, type: 3}
+  - name: frozen_aurora_spire
+    spine: {fileID: 11400000, guid: 9e31abbf6f5254beab66de9f0dd3ee08, type: 2}
+    sprite: {fileID: 21300000, guid: 1ecd042bd5ca8498199e1fa6463d07d4, type: 3}
+  - name: mini_waterfall
+    spine: {fileID: 11400000, guid: f5cdbfee1c4fe4b2091695cc426ea76f, type: 2}
+    sprite: {fileID: 21300000, guid: 830479f0159ef4e5fa6e149ab9844aab, type: 3}
+  - name: pearl_dragon_statue
+    spine: {fileID: 11400000, guid: 21d1a0e1de3024a719ea0ed2bcb24a45, type: 2}
+    sprite: {fileID: 21300000, guid: 24a3435d8c9344113935332e6244c48b, type: 3}
+  - name: phoenix_coral_flame
+    spine: {fileID: 11400000, guid: 9ac187259a96b494ab90890d843e042d, type: 2}
+    sprite: {fileID: 21300000, guid: 6c42b3140c4114a9d8921f654d22401c, type: 3}
+  - name: shiny_huge_stone
+    spine: {fileID: 11400000, guid: 684870ead73884a158822e9307473ff9, type: 2}
+    sprite: {fileID: 21300000, guid: a381dd3ad9b6f4dd9af0fd91fcdec8b9, type: 3}
+  - name: water_wind_chimes
+    spine: {fileID: 11400000, guid: a350ab1f358ae41178e7bc878fec065f, type: 2}
+    sprite: {fileID: 21300000, guid: 1e509dd4abbed42cebab32b735a6bd3f, type: 3}
+  - name: crystal_lotus
+    spine: {fileID: 11400000, guid: 3ce88c6b776404da6b684601a6665e8b, type: 2}
+    sprite: {fileID: 21300000, guid: 402ecd4c61ae1404a92033bc7e01d6e5, type: 3}
+  - name: crystal_reef_gate
+    spine: {fileID: 11400000, guid: 5b520e915a1b541cda62bc9f068b436d, type: 2}
+    sprite: {fileID: 21300000, guid: a93ee669793c34bd9b24c912df863d33, type: 3}
+  - name: golden_koi_statue
+    spine: {fileID: 11400000, guid: f19eccbddf4fd4e5f9466a885f8f602f, type: 2}
+    sprite: {fileID: 21300000, guid: 0f7d2ae2795e84251a3ac42491f0f8cc, type: 3}
+  - name: hermit_crab
+    spine: {fileID: 11400000, guid: b5c310aed0703453c902224b771c90ae, type: 2}
+    sprite: {fileID: 21300000, guid: 83730aff7180a492cac9c825e8817398, type: 3}
+  - name: mini_aurora_waterfall
+    spine: {fileID: 11400000, guid: c260d0d5acbf94f04886b805506e767c, type: 2}
+    sprite: {fileID: 21300000, guid: ada06801b8a5a4930987be62f263f284, type: 3}
+  - name: rainbow_shiny_stone
+    spine: {fileID: 11400000, guid: d11b0e976d1ae4685836e99fd23d6684, type: 2}
+    sprite: {fileID: 21300000, guid: 8dda955fc0f614f658f9968c6e9c0463, type: 3}
+  - name: treasure_chest
+    spine: {fileID: 11400000, guid: 7c27416d8e83843a2a950608d640eab2, type: 2}
+    sprite: {fileID: 21300000, guid: 6ca148e945b414b439c4913ae10a9b22, type: 3}
+  - name: anemone_tectacles
+    spine: {fileID: 11400000, guid: 5025119824d2e4b3bb903c571d634af8, type: 2}
+    sprite: {fileID: 21300000, guid: bf5e3704d83914f40ae27dc33bffc0dc, type: 3}
+  - name: barnacle_cluster
+    spine: {fileID: 11400000, guid: 6fbc0e3295dfc41c788e90b8c0e666b2, type: 2}
+    sprite: {fileID: 21300000, guid: 8396245bd68c44be8aac2f91a44210ff, type: 3}
+  - name: jelly_sprout
+    spine: {fileID: 11400000, guid: 9b9c1eff1bb224a9fb75f1c9b1459077, type: 2}
+    sprite: {fileID: 21300000, guid: 1825e91a06f2a47d08bb00f6f51472ad, type: 3}
+  - name: kelp_leaf
+    spine: {fileID: 11400000, guid: 6ae68b9cb760d4d4cbe64973733b2676, type: 2}
+    sprite: {fileID: 21300000, guid: 9ab645666f46d428a83a464a5248cf6f, type: 3}
+  - name: mini_shell
+    spine: {fileID: 11400000, guid: 842c2b823ce4f4854b2830dec69562a1, type: 2}
+    sprite: {fileID: 21300000, guid: 1bc1b6654e0104470bb5a29f92052f99, type: 3}
+  - name: sea_sponge
+    spine: {fileID: 11400000, guid: 325b6bce37daf4442a4ea1019f3c8f1a, type: 2}
+    sprite: {fileID: 21300000, guid: 07a4001d3140349d693be3bc961b63f6, type: 3}
+  - name: seaweed_strands
+    spine: {fileID: 11400000, guid: b0a27892fb659465689c666363d4fd3b, type: 2}
+    sprite: {fileID: 21300000, guid: ece4a12ea228341a7b5066c66f104ecd, type: 3}
+  - name: tiny_starfish
+    spine: {fileID: 11400000, guid: 82d33ddd617cf4406930f5f9ee525a57, type: 2}
+    sprite: {fileID: 21300000, guid: 2b6aeb7b76924467abded70878643837, type: 3}
+  - name: fishtank
+    spine: {fileID: 0}
+    sprite: {fileID: 21300000, guid: 6d81c931d82f846ab8c769a73611f9ae, type: 3}
+  - name: diamond
+    spine: {fileID: 0}
+    sprite: {fileID: -4193103072154739754, guid: c5e25567f0cae4fb89d4c4e73bc3f6b9, type: 3}

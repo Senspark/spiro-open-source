@@ -1,0 +1,7 @@
+Koi_Of_The_Four.png
+size:366,294
+filter:Linear,Linear
+pma:true
+Koi_Of_The_Four
+bounds:2,2,362,290
+offsets:11,47,384,384

@@ -1,0 +1,69 @@
+
+SKELETON.png
+size: 1938, 262
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Close_Treasure_Chest
+  rotate: false
+  xy: 2, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Glowing
+  rotate: false
+  xy: 1808, 132
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Glowing_02
+  rotate: false
+  xy: 1808, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_01
+  rotate: false
+  xy: 260, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_02
+  rotate: false
+  xy: 518, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_03
+  rotate: false
+  xy: 776, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_04
+  rotate: false
+  xy: 1034, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_05
+  rotate: false
+  xy: 1292, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+Open_Treasure_Chest_06
+  rotate: false
+  xy: 1550, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

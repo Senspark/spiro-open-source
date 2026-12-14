@@ -1,0 +1,7 @@
+Obsidian_Lion_Fish.png
+size:366,288
+filter:Linear,Linear
+pma:true
+Obsidian_Lion_Fish
+bounds:2,2,362,284
+offsets:11,50,384,384

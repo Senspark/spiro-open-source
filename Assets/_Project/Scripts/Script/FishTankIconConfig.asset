@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8c663a203cb44dc93684d734313e93, type: 3}
+  m_Name: FishTankIconConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FishTankIconConfig
+  fishTankIcon: {fileID: 21300000, guid: 6d81c931d82f846ab8c769a73611f9ae, type: 3}
+  entries:
+  - rarity: 0
+    sprite: {fileID: 21300000, guid: 6d81c931d82f846ab8c769a73611f9ae, type: 3}
+  - rarity: 1
+    sprite: {fileID: 21300000, guid: 11b6682fb796240cb85c7bfd86957c35, type: 3}
+  - rarity: 2
+    sprite: {fileID: 21300000, guid: 140acb9699b4649a380758414e2f362b, type: 3}
+  - rarity: 3
+    sprite: {fileID: 21300000, guid: 3ca72437a421544389994b6f37594b40, type: 3}
+  - rarity: 4
+    sprite: {fileID: 21300000, guid: 35703f6b0f4c74e9e98fff5dd6644702, type: 3}
+  - rarity: 5
+    sprite: {fileID: 21300000, guid: 3ff3ee1c1f0284b71bb7325a0245a7fa, type: 3}

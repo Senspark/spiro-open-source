@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 253, 255
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR10_lace_coral_002_EXPORT_256x256
+  rotate: false
+  xy: 2, 2
+  size: 249, 251
+  orig: 256, 256
+  offset: 4, 3
+  index: -1

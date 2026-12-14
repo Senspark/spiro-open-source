@@ -1,0 +1,7 @@
+Mythic_Kirin_Fish.png
+size:366,336
+filter:Linear,Linear
+pma:true
+Mythic_Kirin_Fish
+bounds:2,2,362,332
+offsets:11,26,384,384

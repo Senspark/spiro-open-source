@@ -1,0 +1,7 @@
+Celestial_Betta.png
+size:366,342
+filter:Linear,Linear
+pma:true
+Celestial_Betta
+bounds:2,2,362,338
+offsets:11,23,384,384

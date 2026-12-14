@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 260, 244
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR08_fan_coral_002_EXPORT_256x240
+  rotate: false
+  xy: 2, 2
+  size: 256, 240
+  orig: 256, 240
+  offset: 0, 0
+  index: -1

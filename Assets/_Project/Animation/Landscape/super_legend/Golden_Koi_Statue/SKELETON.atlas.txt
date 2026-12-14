@@ -1,0 +1,90 @@
+
+SKELETON.png
+size: 662, 498
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Golden_Koi_Statue_02
+  rotate: false
+  xy: 2, 250
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-00
+  rotate: false
+  xy: 2, 250
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-01
+  rotate: false
+  xy: 2, 2
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-02
+  rotate: false
+  xy: 178, 250
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-03
+  rotate: false
+  xy: 178, 2
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-04
+  rotate: false
+  xy: 354, 250
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-01-05
+  rotate: false
+  xy: 354, 2
+  size: 174, 246
+  orig: 256, 256
+  offset: 41, 5
+  index: -1
+Golden_Koi_Statue_02_P-02-01
+  rotate: false
+  xy: 530, 368
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Golden_Koi_Statue_02_P-02-02
+  rotate: false
+  xy: 530, 238
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Golden_Koi_Statue_02_P-02-03
+  rotate: false
+  xy: 530, 108
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Icon_Bubble
+  rotate: false
+  xy: 530, 42
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Icon_Star
+  rotate: false
+  xy: 596, 42
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

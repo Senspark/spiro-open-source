@@ -1,0 +1,7 @@
+Rainbow_Discus.png
+size:348,366
+filter:Linear,Linear
+pma:true
+Rainbow_Discus
+bounds:2,2,344,362
+offsets:20,11,384,384

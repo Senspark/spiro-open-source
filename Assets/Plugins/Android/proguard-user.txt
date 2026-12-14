@@ -1,0 +1,125 @@
+##############################################################################
+# Spiro — user R8/ProGuard rules
+#
+# Applied on top of Unity's generated proguard-unity.txt (which keeps
+# com.unity3d.player.**, org.fmod.**, the GameActivity/gametextinput bridge and
+# the Unity notification manager) whenever
+#   Player Settings ▸ Publishing Settings ▸ Minify ▸ Release
+# is enabled. Enabled to raise Play Console ▸ App optimization ▸ Obfuscation,
+# which was at 21% with minification off — only the pre-obfuscated ad SDKs
+# counted.
+#
+# R8 renames every class it is not explicitly told to keep. It only sees
+# compile-time references, so anything reached by NAME is invisible to it:
+#
+#   1. C# → Java   AndroidJavaClass / AndroidJavaObject / AndroidJavaProxy
+#   2. native → Java   JNI FindClass / GetMethodID from a plugin .so
+#   3. Java reflection inside a library that ships no consumer proguard.txt
+#
+# Every rule below covers one of those three cases. Deleting one produces a
+# ClassNotFoundException / NoSuchMethodError at runtime, never a build error —
+# so verify on device, not just by building.
+#
+# Libraries NOT listed here ship their own consumer rules inside their AAR and
+# need nothing from us: Firebase (app/analytics/config/crashlytics), AppLovin
+# MAX, AppsFlyer, Google Mobile Ads,
+# play-services-*, androidx.*, billingclient, kotlin-stdlib, coroutines,
+# and kotlinx-serialization. Verified by inspecting each AAR for a proguard.txt entry.
+##############################################################################
+
+
+# --- Readable stack traces ---------------------------------------------------
+# Obfuscation is fine; losing line numbers is not. Play Console deobfuscates
+# Android vitals automatically from the mapping file AGP embeds in the AAB, but
+# only if these attributes survive. Signature / InnerClasses / EnclosingMethod
+# are additionally required by Kotlin reflection and by generic JNI callbacks.
+-keepattributes SourceFile,LineNumberTable,Signature,InnerClasses,EnclosingMethod,Exceptions,*Annotation*
+-renamesourcefileattribute SourceFile
+
+
+# --- Our own Android code ----------------------------------------------------
+# Reached from C# by name (Assets/_Project/Scripts): MediaControllerPlugin,
+# MusicPlayer, SfxPlayer, FitnessBridge, StepBridge, DebugProcessKiller — plus
+# the manifest components MusicForegroundService, StepCounterService,
+# HealthConnectPermissionActivity and SpiroActivity.
+#
+# The nested callback interfaces (FitnessBridge$CaloriesCallback,
+# FitnessBridge$PermissionCallback, FitnessBridge$CombinedPermissionCallback,
+# FitnessBridge$WriteCallback, StepBridge$PermissionCallback,
+# StepBridge$ReconcileCallback) are implemented on the C# side by
+# AndroidJavaProxy, which builds a java.lang.reflect.Proxy from the interface
+# name and dispatches by method name — so the interfaces and their method
+# signatures must survive intact, not just the classes.
+#
+# Kept fully unobfuscated on purpose: this is ~12 classes, so renaming them
+# buys nothing measurable, and it keeps our own Crashlytics stack traces
+# readable — which matters while the restore-after-process-death fixes in
+# Assets/_Project/Plan/android_restore_after_process_death_crashes.md are still
+# being verified in the field.
+-keep class network.spiro.** { *; }
+
+
+# --- Google Sign-In (Assets/Plugins/Android/google-signin-support-1.0.4.aar) --
+# libnative-googlesignin.so resolves these with JNI FindClass at runtime, and
+# this AAR ships NO consumer proguard.txt — nothing else keeps them. Renaming
+# GoogleSignInFragment or GoogleSignInHelper breaks every sign-in path in
+# GoogleLoginService (LoginGoogle / ForceLoginGoogle / LinkGoogle /
+# UnlinkGoogle).
+-keep class com.google.googlesignin.** { *; }
+-keep class com.google.nativelib.googlesignin.** { *; }
+
+# libnative-googlesignin.so also does GetMethodID by name on the GMS account
+# object it receives back: getId, getIdToken, getEmail, getDisplayName,
+# getGivenName, getFamilyName, getPhotoUrl, getServerAuthCode (verified by
+# dumping the .so's string table). play-services-basement's consumer rules only
+# `-keepnames class * implements ReflectedParcelable`, which preserves the class
+# NAME but lets R8 rename every one of those getters — GetMethodID then returns
+# NULL and the next JNI call aborts the runtime mid-sign-in.
+-keep class com.google.android.gms.auth.api.signin.GoogleSignInAccount { *; }
+
+
+# --- ByteBrew (bytebrewlibrary-unity.aar — no consumer rules) ----------------
+# ByteBrewHandler / ByteBrewListener / ByteBrewPushNotifications are all
+# instantiated from C# by fully-qualified name.
+-keep class com.bytebrew.bytebrewlibrary.** { *; }
+
+
+# --- In-game debug console (IngameDebugConsole.aar) --------------------------
+# DebugConsole and DebugConsoleLogcatLogger are called by name, and
+# DebugConsoleLogcatLogReceiver is implemented by an AndroidJavaProxy.
+-keep class com.yasirkula.unity.** { *; }
+
+
+# --- Google Play Games / Nearby bridge ---------------------------------------
+# ConnectionLifecycleCallbackProxy and PayloadCallbackProxy are the Java halves
+# of AndroidJavaProxy callbacks in AndroidNearbyConnectionClient.cs.
+-keep class com.google.games.bridge.** { *; }
+
+
+# --- Flurry (flurry-unity.aar — no consumer rules) ---------------------------
+# FlurryAgentAndroid.cs walks FlurryAgent$Builder, FlurryConfig,
+# FlurryEvent$Params, FlurryPublisherSegmentation and friends by name, and
+# implements FlurryConfigListener / FlurryMessagingListener /
+# FlurryPrivacySession$Callback as AndroidJavaProxy interfaces.
+# No-op while the Flurry AAR is not in the Android dependency set.
+-keep class com.flurry.** { *; }
+
+
+# --- AppLovin MAX Unity bridge ------------------------------------------------
+# MaxSdkAndroid.cs calls com.applovin.mediation.unity.MaxUnityPlugin by name and
+# implements MaxUnityAdManager$BackgroundCallback as an AndroidJavaProxy. The
+# SDK's own rules cover the SDK, not necessarily this Unity-only bridge.
+-keep class com.applovin.mediation.unity.** { *; }
+
+
+# --- GMS entry points we resolve by name -------------------------------------
+# play-services ships @KeepName-driven rules that cover most public API, but
+# these three are looked up as raw strings from C#, so pin them explicitly.
+# Any of these is a no-op if the artifact is not in the dependency set.
+# AdsManager.cs:440-442 calls getAdvertisingIdInfo() then getId() on the
+# returned AdvertisingIdClient$Info — the nested class needs keeping too, or the
+# GAID lookup fails silently inside its try/catch. play-services-ads-identifier
+# is a real dependency (mainTemplate.gradle:24), so this is not a no-op.
+-keep class com.google.android.gms.ads.identifier.** { *; }
+-keep class com.google.android.gms.games.PlayGames { *; }
+-keep class com.google.android.gms.nearby.** { *; }

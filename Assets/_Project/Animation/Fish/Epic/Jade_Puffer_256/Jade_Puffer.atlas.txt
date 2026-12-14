@@ -1,0 +1,7 @@
+Jade_Puffer.png
+size:246,182
+filter:Linear,Linear
+pma:true
+Jade_Puffer
+bounds:2,2,242,178
+offsets:7,39,256,256

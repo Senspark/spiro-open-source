@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 256, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Seaweed_Strands_080_x_128
+  rotate: true
+  xy: 2, 2
+  size: 80, 128
+  orig: 80, 128
+  offset: 0, 0
+  index: -1

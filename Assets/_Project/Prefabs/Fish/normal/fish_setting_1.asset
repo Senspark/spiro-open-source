@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1ac2ce6102f64167a315f8ed8f87edf, type: 3}
+  m_Name: fish_setting_1
+  m_EditorClassIdentifier: 
+  fishName: 0
+  isForeground: 1
+  allowMidgroundBand: 1
+  fishPrefab: {fileID: 5811385693833516705, guid: 8fd63cf9e637d41dc9f20d7949e65a12, type: 3}
+  fishCount: 0
+  speedMultiplier: 0.7
+  maxSpeed: 4.5
+  maxForce: 1.5
+  fishWidth: 3
+  fishHeight: 3
+  fishViewSmoothFactor: 0.15
+  fishViewMinRotationSpeed: 0.2
+  fishViewRotationSmoothFactor: 0.3
+  perceptionRadius: 1.5
+  separationRadius: 1
+  separationWeight: 8
+  cohesionWeight: 0.3
+  alignmentWeight: 0.5
+  targetWeight: 0.5
+  boundaryWeight: 1.5

@@ -1,0 +1,7 @@
+Crystal_Lotus_Jellyfish.png
+size:263,365
+filter:Linear,Linear
+pma:true
+Crystal_Lotus_Jellyfish
+bounds:2,2,259,361
+offsets:63,11,384,384

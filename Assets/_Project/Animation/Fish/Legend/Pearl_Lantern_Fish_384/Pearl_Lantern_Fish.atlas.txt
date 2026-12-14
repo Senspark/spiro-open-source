@@ -1,0 +1,7 @@
+Pearl_Lantern_Fish.png
+size:360,366
+filter:Linear,Linear
+pma:true
+Pearl_Lantern_Fish
+bounds:2,2,356,362
+offsets:14,11,384,384

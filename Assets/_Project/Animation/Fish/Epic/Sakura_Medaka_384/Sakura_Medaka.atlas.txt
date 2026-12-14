@@ -1,0 +1,7 @@
+Sakura_Medaka.png
+size:366,216
+filter:Linear,Linear
+pma:true
+Sakura_Medaka
+bounds:2,2,362,212
+offsets:11,86,384,384

@@ -1,0 +1,7 @@
+Luminious_Seahorse.png
+size:198,366
+filter:Linear,Linear
+pma:true
+Luminious_Seahorse
+bounds:2,2,194,362
+offsets:95,11,384,384

@@ -1,0 +1,20 @@
+
+SKELETON.png
+size: 315, 230
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Crystal_Lotus
+  rotate: false
+  xy: 2, 2
+  size: 245, 226
+  orig: 256, 256
+  offset: 5, 15
+  index: -1
+Icon_Star
+  rotate: false
+  xy: 249, 164
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

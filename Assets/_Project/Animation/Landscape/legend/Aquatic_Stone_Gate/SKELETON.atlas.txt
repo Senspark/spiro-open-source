@@ -1,0 +1,20 @@
+
+SKELETON.png
+size: 316, 250
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Aquatic_Stone_Gate
+  rotate: false
+  xy: 2, 2
+  size: 246, 246
+  orig: 256, 256
+  offset: 5, 5
+  index: -1
+Icon_Star
+  rotate: false
+  xy: 250, 184
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

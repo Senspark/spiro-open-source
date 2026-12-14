@@ -1,0 +1,10 @@
+<linker>
+    <assembly fullname="Assembly-CSharp">
+        <type fullname="ColorToneRendererFeature" preserve="all"/>
+        <!-- Nested class — IL2CPP uses '+' separator for nested types -->
+        <type fullname="ColorToneRendererFeature+ColorTonePass" preserve="all"/>
+        <type fullname="ColorToneFilter" preserve="all"/>
+        <type fullname="ColorToneSettings" preserve="all"/>
+        <type fullname="ColorTonePreset" preserve="all"/>
+    </assembly>
+</linker>

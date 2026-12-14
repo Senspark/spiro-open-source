@@ -1,0 +1,7 @@
+Nebula_Discus.png
+size:365,351
+filter:Linear,Linear
+pma:true
+Nebula_Discus
+bounds:2,2,361,347
+offsets:12,18,384,384

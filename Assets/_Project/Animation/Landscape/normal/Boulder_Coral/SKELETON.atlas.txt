@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 260, 212
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR01_boulder_coral_002_EXPORT_256x208
+  rotate: false
+  xy: 2, 2
+  size: 256, 208
+  orig: 256, 208
+  offset: 0, 0
+  index: -1

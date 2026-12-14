@@ -1,0 +1,20 @@
+
+SKELETON.png
+size: 316, 238
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Crystal_Reef_Gate
+  rotate: true
+  xy: 2, 2
+  size: 234, 246
+  orig: 256, 256
+  offset: 11, 5
+  index: -1
+Icon_Star
+  rotate: false
+  xy: 250, 172
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

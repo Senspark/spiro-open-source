@@ -1,0 +1,1045 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 940c1e1d804e0426b80153c45c7ed040, type: 3}
+  m_Name: AchievementConfig
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementConfig
+  personalBests:
+  - type: 0
+    dataEntry:
+      name: Meditation Record
+      desc: record_00
+  - type: 1
+    dataEntry:
+      name: Streak Record
+      desc: record_02
+  - type: 2
+    dataEntry:
+      name: Star Core Record
+      desc: record_03
+  - type: 3
+    dataEntry:
+      name: Quality Session
+      desc: record_05
+  - type: 4
+    dataEntry:
+      name: Playtime Record
+      desc: record_06
+  - type: 5
+    dataEntry:
+      name: Zen Record
+      desc: record_08
+  - type: 6
+    dataEntry:
+      name: Fusion Record
+      desc: record_09
+  - type: 7
+    dataEntry:
+      name: Master Collector
+      desc: record_10
+  - type: 49
+    dataEntry:
+      name: Daily Session Record
+      desc: record_01
+  - type: 50
+    dataEntry:
+      name: Daily Star Core Record
+      desc: record_04
+  - type: 51
+    dataEntry:
+      name: Daily Hours Record
+      desc: record_07
+  - type: 52
+    dataEntry:
+      name: Highest Rank Record
+      desc: record_11
+  - type: 53
+    dataEntry:
+      name: Season Rank Record
+      desc: record_12
+  entries:
+  - type: 9
+    dataEntry:
+      mascot: {fileID: 21300000, guid: fba4c544ae4b14fa493c9743a8c147da, type: 3}
+      mascotInfo: {fileID: 21300000, guid: d93f43e5cf71d464e9f8429a85e81300, type: 3}
+      name: First Splash
+      lockedFrame: {fileID: 21300000, guid: 746c6beb526284f22843d46fec86d56c, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 4ae4cd2d2fb9f44c28cb24cd4e706dec, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_00
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      completeText: med_01
+  - type: 10
+    dataEntry:
+      mascot: {fileID: 21300000, guid: bface767d3eab4a00a2694b7d022006c, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 6dd567abcc1ab4be59ec553e42ef8a57, type: 3}
+      name: Focus Champion
+      lockedFrame: {fileID: 21300000, guid: c0bc6a26d6c424343b3bd1597c3c5250, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 3e975436923f84cb5bf240abe66aaa09, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_02
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_03
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_04
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_05
+        frameType: 1
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_06
+        frameType: 1
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_07
+        frameType: 1
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_08
+  - type: 11
+    dataEntry:
+      mascot: {fileID: 21300000, guid: af299520d68f74c3c9e49e22c462a97b, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 945676aaa95544d7f9ebeea39d8f1044, type: 3}
+      name: Relax Guru
+      lockedFrame: {fileID: 21300000, guid: 3aa2182b2f19749cf9b4213cfbb008b2, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: a5fedbafcccf24926883961519f2a233, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_09
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_10
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_11
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_12
+        frameType: 2
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_13
+        frameType: 2
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_14
+        frameType: 2
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_15
+  - type: 12
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 94696ad1affe44f11bb0ed5f7ca63287, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 56f8d380abd4a423bbf65a932753cdba, type: 3}
+      name: Calm Titan
+      lockedFrame: {fileID: 21300000, guid: 9f3452dccb1174c499fd181238f70983, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 38d73b0c1fc6d46cd8621c75b19be0b1, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_16
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_17
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_18
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_19
+        frameType: 3
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_20
+        frameType: 3
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_21
+        frameType: 3
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_22
+  - type: 13
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 06e20f3dc8b934130969e31ade25f3c8, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 2ef01c7fc2fef416f820f479c9f06f66, type: 3}
+      name: Walk Guru
+      lockedFrame: {fileID: 21300000, guid: a9e2cd028b0f14e3bb1bd0ecdf7588a4, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: bcc60df73827c489d91dd52054dfacd5, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_23
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_24
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_25
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_26
+        frameType: 4
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_27
+        frameType: 4
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_28
+        frameType: 4
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_29
+  - type: 14
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 1c7ced9cee6a7444da1e900dabb3142c, type: 3}
+      mascotInfo: {fileID: 21300000, guid: c11d955bfa2224a7490095322b5240b5, type: 3}
+      name: Sleep Angel
+      lockedFrame: {fileID: 21300000, guid: b4be4e372ab864266b1a1023ef0b27de, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 283c36f0ba9394651b4335244c920114, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_30
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_31
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_32
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_33
+        frameType: 5
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_34
+        frameType: 5
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_35
+        frameType: 5
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_36
+  - type: 15
+    dataEntry:
+      mascot: {fileID: 21300000, guid: d79e8b808ddb344d1b1888f3c25ee2e5, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 2a3cbdec5c7ee4d45aa11bbacd72258e, type: 3}
+      name: AutoPlay Titan
+      lockedFrame: {fileID: 21300000, guid: 86c6979ffc4c7400ca60a1d47901cf6b, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 9b84efd68933f4986bed504c4a5070c0, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_37
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_38
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_39
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_40
+        frameType: 6
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_41
+        frameType: 6
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_42
+        frameType: 6
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_43
+  - type: 16
+    dataEntry:
+      mascot: {fileID: 21300000, guid: e7364789ddd6741b7beb8a3604df8683, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 978cdb481f6c34c60bc53aeaf25f40b1, type: 3}
+      name: Zen Harmony
+      lockedFrame: {fileID: 21300000, guid: c8971de6e071e4a33a6b3db1a28d6f51, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 83536ce9b88834d8881c32369710eb35, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_58
+        frameType: 7
+        rewards: 1-FishTank-Epic,4-Fish-Epic,4-Landscape-Epic,100-Diamond
+      completeText: med_59
+  - type: 17
+    dataEntry:
+      mascot: {fileID: 21300000, guid: a563321b17d6d4e99bc33bc7ab6323be, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 5321afd2cd426433f9aedc2ad807e8b5, type: 3}
+      name: Quality Meditator
+      lockedFrame: {fileID: 21300000, guid: 9aa3822b0fc034e288055f3d93c1a0c2, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 786391e4851d44ea0bb5885cca21c441, type: 3}
+      conditions:
+      - condition: 1
+        desc: sq_00
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 3
+        desc: sq_01
+        frameType: 0
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 5
+        desc: sq_02
+        frameType: 0
+        rewards: 2-Fish-Rare,2-Landscape-Rare,50-Diamond
+      - condition: 10
+        desc: sq_03
+        frameType: 1
+        rewards: 1-FishTank-Rare,100-Diamond
+      - condition: 30
+        desc: sq_04
+        frameType: 1
+        rewards: 1-Fish-SuperRare,1-Landscape-SuperRare,150-Diamond
+      - condition: 50
+        desc: sq_05
+        frameType: 1
+        rewards: 1-FishTank-SuperRare,250-Diamond
+      completeText: sq_06
+  - type: 18
+    dataEntry:
+      mascot: {fileID: 21300000, guid: bd6218570e17147da9aa9cf6dccbca84, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 1d047e5cafbfa4b26b2cc789be95eef4, type: 3}
+      name: Meditation Adept
+      lockedFrame: {fileID: 21300000, guid: 4e1bf26310805477fb6219624afe09e1, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 82ea57a5c80524cfdb79ddd5d1444dc1, type: 3}
+      conditions:
+      - condition: 12
+        desc: sq_07
+        frameType: 0
+        rewards: 2-Fish-Rare,2-Landscape-Rare,50-Diamond
+      - condition: 24
+        desc: sq_08
+        frameType: 0
+        rewards: 1-FishTank-Rare,80-Diamond
+      - condition: 36
+        desc: sq_09
+        frameType: 0
+        rewards: 1-Fish-SuperRare,1-Landscape-SuperRare,150-Diamond
+      - condition: 48
+        desc: sq_10
+        frameType: 2
+        rewards: 1-FishTank-SuperRare,200-Diamond
+      - condition: 60
+        desc: sq_11
+        frameType: 2
+        rewards: 2-Fish-Epic,2-Landscape-Epic,250-Diamond
+      - condition: 72
+        desc: sq_12
+        frameType: 2
+        rewards: 1-FishTank-Epic,300-Diamond
+      completeText: sq_13
+  - type: 19
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 73c87251bf2bc4d009c65037562b3156, type: 3}
+      mascotInfo: {fileID: 21300000, guid: fede1fadb2a574c93b861bbd402d4434, type: 3}
+      name: Streak Guru
+      lockedFrame: {fileID: 21300000, guid: d4c669158908747dfb292f9facbaa858, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 5fa09f3008ad7445c8d1318ff8181331, type: 3}
+      conditions:
+      - condition: 3
+        desc: str_00
+        frameType: 3
+        rewards: 3-Fish-Common,2-Landscape-Common
+      - condition: 7
+        desc: str_01
+        frameType: 3
+        rewards: 5-Fish-Rare,2-Landscape-Rare
+      - condition: 14
+        desc: str_02
+        frameType: 4
+        rewards: 1-FishTank-Rare,100-Diamond
+      - condition: 30
+        desc: str_03
+        frameType: 4
+        rewards: 1-FishTank-SuperRare,150-Diamond
+      - condition: 60
+        desc: str_04
+        frameType: 7
+        rewards: 3-Fish-SuperRare,2-Landscape-SuperRare,200-Diamond
+      - condition: 100
+        desc: str_05
+        frameType: 7
+        rewards: 1-FishTank-Epic,500-Diamond
+      completeText: str_06
+  - type: 20
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 56825f53265234a54a58dd554635a695, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 370aed2d44ef64770b1705b2efc7d0eb, type: 3}
+      name: Streak Recover
+      lockedFrame: {fileID: 21300000, guid: b7865863b7c1f4108a0ca80c200aad5d, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 689a11fd082f84623b421c2fb5e4f3c3, type: 3}
+      conditions:
+      - condition: 1
+        desc: str_07
+        frameType: 2
+        rewards: 2-Fish-Common,2-Landscape-Common
+      completeText: str_08
+  - type: 21
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 2ec319c7d26f248488efb236ceee7201, type: 3}
+      mascotInfo: {fileID: 21300000, guid: ee781c5b12ce94ab0b0b7316b1f225fe, type: 3}
+      name: Zen Master
+      lockedFrame: {fileID: 21300000, guid: 70a65c38955e24da3a0cdfe542b53557, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 5b07814d19c9044e4b2def00f608875c, type: 3}
+      conditions:
+      - condition: 2
+        desc: zen_00
+        frameType: 1
+        rewards: 4-Fish-Common,2-Landscape-Common,50-Diamond
+      - condition: 3
+        desc: zen_01
+        frameType: 2
+        rewards: 2-Fish-Rare,1-Landscape-Rare,100-Diamond
+      - condition: 4
+        desc: zen_02
+        frameType: 3
+        rewards: 1-FishTank-Rare,150-Diamond
+      - condition: 5
+        desc: zen_03
+        frameType: 4
+        rewards: 2-Fish-SuperRare,1-Landscape-SuperRare,200-Diamond
+      - condition: 6
+        desc: zen_04
+        frameType: 5
+        rewards: 2-Fish-Epic,2-Landscape-Epic,250-Diamond
+      - condition: 7
+        desc: zen_05
+        frameType: 6
+        rewards: 1-FishTank-Epic,500-Diamond
+      completeText: zen_06
+  - type: 22
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 2867b7c8093904678b7dad6298bd0494, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 2c10b48470c8c404d9b25bf672b3f4ad, type: 3}
+      name: Fusion Master
+      lockedFrame: {fileID: 21300000, guid: 184a49432f71f429d95c44fb57b40c43, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: f926c2818f543489d80d0cf53cf3124f, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_00
+        frameType: 0
+        rewards: 4-Fish-Common,30-Diamond
+      - condition: 10
+        desc: fus_01
+        frameType: 0
+        rewards: 1-Fish-Rare,50-Diamond
+      - condition: 100
+        desc: fus_02
+        frameType: 2
+        rewards: 2-Fish-SuperRare,2-Landscape-Rare,100-Diamond
+      - condition: 200
+        desc: fus_03
+        frameType: 2
+        rewards: 1-FishTank-SuperRare,200-Diamond
+      completeText: fus_04
+  - type: 24
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 6d69d93dad0de409d813e19278fee552, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9d7f8913f08bd4862a594fa55de15cf2, type: 3}
+      name: Core Hunter
+      lockedFrame: {fileID: 21300000, guid: 90edf075b18c3491eab2c80c0a2b0b4b, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 21cda58adb886426ebe25b3f8168299b, type: 3}
+      conditions:
+      - condition: 100
+        desc: sc_00
+        frameType: 2
+        rewards: 1-Fish-Common
+      - condition: 1000
+        desc: sc_01
+        frameType: 2
+        rewards: 6-Fish-Common,2-Landscape-Common
+      - condition: 10000
+        desc: sc_02
+        frameType: 2
+        rewards: 10-Fish-Common,5-Landscape-Common
+      - condition: 50000
+        desc: sc_03
+        frameType: 6
+        rewards: 2-Fish-Rare,1-Landscape-Rare,100-Diamond
+      - condition: 100000
+        desc: sc_04
+        frameType: 6
+        rewards: 4-Fish-Rare,2-Landscape-Rare,150-Diamond
+      - condition: 200000
+        desc: sc_05
+        frameType: 6
+        rewards: 2-Fish-SuperRare,1-Landscape-SuperRare,200-Diamond
+      - condition: 300000
+        desc: sc_06
+        frameType: 7
+        rewards: 4-Fish-SuperRare,2-Landscape-SuperRare,250-Diamond
+      - condition: 500000
+        desc: sc_07
+        frameType: 7
+        rewards: 2-Fish-Epic,1-Landscape-Epic,300-Diamond
+      completeText: sc_08
+  - type: 26
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 449dc001d3d234f43912d6a93f88b40a, type: 3}
+      mascotInfo: {fileID: 21300000, guid: cbbde455d8a334144b3c6173ff07723e, type: 3}
+      name: Aquarium Curator
+      lockedFrame: {fileID: 21300000, guid: c32bae815a6ec403b8711877da0fe6c7, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 0bfa81e45cc4e4d20893a531b3c7d905, type: 3}
+      conditions:
+      - condition: 1
+        desc: aqu_00
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common,10-Diamond
+      - condition: 10
+        desc: aqu_01
+        frameType: 0
+        rewards: 10-Fish-Common,4-Landscape-Common,50-Diamond
+      - condition: 50
+        desc: aqu_02
+        frameType: 2
+        rewards: 2-Fish-Rare,1-Landscape-Rare,100-Diamond
+      - condition: 100
+        desc: aqu_03
+        frameType: 2
+        rewards: 2-Fish-SuperRare,1-Landscape-SuperRare,200-Diamond
+      completeText: aqu_04
+  - type: 27
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 68e451cb699924b2f9c4776993615c6e, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 5e8c86ed4aa554b61a66b00047deceb6, type: 3}
+      name: Marine Collector
+      lockedFrame: {fileID: 21300000, guid: 422d67c56fca2464c97f48635f240f2f, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 0e1f6901c6b934694a72c260ba74cc7b, type: 3}
+      conditions:
+      - condition: 10
+        desc: aqu_05
+        frameType: 0
+        rewards: 10-Diamond
+      - condition: 100
+        desc: aqu_06
+        frameType: 0
+        rewards: 1-Landscape-Rare,50-Diamond
+      - condition: 500
+        desc: aqu_07
+        frameType: 4
+        rewards: 1-Landscape-SuperRare,100-Diamond
+      - condition: 1000
+        desc: aqu_08
+        frameType: 4
+        rewards: 1-Landscape-Epic,200-Diamond
+      completeText: aqu_09
+  - type: 28
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 7009544f02987466c8c27904bf7885f9, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 88613bd7df8ca487eba19f0c2131ebb4, type: 3}
+      name: Landscape Curator
+      lockedFrame: {fileID: 21300000, guid: 4fb29d28a70904695a118fb2eadb0b85, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 84d4a8878c8394fc1baf32cc1e8c3631, type: 3}
+      conditions:
+      - condition: 10
+        desc: aqu_10
+        frameType: 0
+        rewards: 10-Diamond
+      - condition: 100
+        desc: aqu_11
+        frameType: 0
+        rewards: 1-Fish-Rare,50-Diamond
+      - condition: 500
+        desc: aqu_12
+        frameType: 6
+        rewards: 1-Fish-SuperRare,100-Diamond
+      - condition: 1000
+        desc: aqu_13
+        frameType: 6
+        rewards: 1-Fish-Epic,200-Diamond
+      completeText: aqu_14
+  - type: 30
+    dataEntry:
+      mascot: {fileID: 21300000, guid: a9daacda5b96448109d0f11d5f6fc8e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 4723389c4c1d444ef82c3893b0ecbebb, type: 3}
+      name: Ocean Resonance
+      lockedFrame: {fileID: 21300000, guid: 57a89dac135de40fda088fd5c3c74369, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: aa25a01004d7d43b8b6463a351624ee7, type: 3}
+      conditions:
+      - condition: 50
+        desc: com_08
+        frameType: 1
+        rewards: 4-Fish-Common,2-Landscape-Common,50-Diamond
+      - condition: 100
+        desc: com_09
+        frameType: 2
+        rewards: 1-FishTank-Rare,100-Diamond
+      completeText: com_10
+  - type: 31
+    dataEntry:
+      mascot: {fileID: 21300000, guid: bc046baf303ba4b978e19e0910561804, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 104e0649d107f4baa942ee5727771e6b, type: 3}
+      name: Community Builder
+      lockedFrame: {fileID: 21300000, guid: 5294dc38cc27d436584bbed046794a5e, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: d6233494f193a49da9b3da4ed78c4a89, type: 3}
+      conditions:
+      - condition: 10
+        desc: com_11
+        frameType: 3
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 50
+        desc: com_12
+        frameType: 4
+        rewards: 10-Fish-Common,5-Landscape-Common,50-Diamond
+      - condition: 100
+        desc: com_13
+        frameType: 5
+        rewards: 20-Fish-Common,10-Landscape-Common,100-Diamond
+      - condition: 200
+        desc: com_14
+        frameType: 6
+        rewards: 1-FishTank-Rare,150-Diamond
+      completeText: com_15
+  - type: 32
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 28653677f47db451ab824166b02dae0a, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 4451cdfe7e47640bfa01cb6a70bdb2ed, type: 3}
+      name: Loyal Voyager
+      lockedFrame: {fileID: 21300000, guid: f49d09bf1e3664bcdae4579beb387d45, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: e85b06b96d2fc41729b2e5696588b945, type: 3}
+      conditions:
+      - condition: 1
+        desc: prs_00
+        frameType: 6
+        rewards: 1-FishTank-Legend,500-Diamond
+      completeText: prs_01
+  - type: 33
+    dataEntry:
+      mascot: {fileID: 21300000, guid: b8688f22b96d54495b0488859cbce0e8, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 261afd75f51af47a3b22f5d1828e89c4, type: 3}
+      name: Founding Flow
+      lockedFrame: {fileID: 21300000, guid: f03b95062e8b345e791bf5327a28b813, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: ca439bcce114c4d2cae6a98ffdd4535d, type: 3}
+      conditions:
+      - condition: 1
+        desc: prs_02
+        frameType: 5
+        rewards: 1-Fish-Legend,100-Diamond
+      completeText: prs_03
+  - type: 34
+    dataEntry:
+      mascot: {fileID: 21300000, guid: e9f1e3d8ca90b4d40b020d7e3374a723, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 85f2da4e030fb45d9bc151cd8ca6b92d, type: 3}
+      name: Zen Grandmaster
+      lockedFrame: {fileID: 21300000, guid: 704b87274c879458aa83571cb1a511be, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 2727e02f4615643dcab72fb982329a82, type: 3}
+      conditions:
+      - condition: 1
+        desc: prs_04
+        frameType: 7
+        rewards: 1-FishTank-Legend,1000-Diamond
+      completeText: prs_05
+  - type: 35
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 433372a7c81d6402ab240862eb8000e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 41bc362e6429044e4abd0b518ea9fdee, type: 3}
+      name: Ultimate Curator
+      lockedFrame: {fileID: 21300000, guid: 284ebba0886984bae8b847eacc5670bf, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: d672656689abc44089574d12ed793c62, type: 3}
+      conditions:
+      - condition: 1
+        desc: prs_06
+        frameType: 6
+        rewards: 1-FishTank-SuperLegend,500-Diamond
+      completeText: prs_07
+  - type: 23
+    dataEntry:
+      mascot: {fileID: 21300000, guid: a8327a083b05f435aae4c4f267e7c582, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 833e30ddeccfa42a39d5e536f8fd4de9, type: 3}
+      name: Rare Seeker
+      lockedFrame: {fileID: 21300000, guid: 0196a299d9e9c4872b795c968ba56b26, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: eaeb912a56c0b447a86bc22960a1bf5b, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_05
+        frameType: 3
+        rewards: 4-Fish-Common
+      completeText: fus_06
+  - type: 38
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 0477649f146bb4d5ab6bb85f72d77f3f, type: 3}
+      mascotInfo: {fileID: 21300000, guid: c6e735a4dece446d6838d9144d1379d9, type: 3}
+      name: Treasure Hunter
+      lockedFrame: {fileID: 21300000, guid: 5ed3e02af90cc4202a1697960729c8c0, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: cce152b138f714147b5c0977b7e005d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_07
+        frameType: 4
+        rewards: 1-Fish-Rare,50-Diamond
+      completeText: fus_08
+  - type: 39
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 44a0ba852e32d418599d0bdd3231f080, type: 3}
+      mascotInfo: {fileID: 21300000, guid: d8fbdee740f54469cb444ed011db5cf8, type: 3}
+      name: Epic Collector
+      lockedFrame: {fileID: 21300000, guid: ca0e7567f33794e46aa6156aac893142, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 5cdb77fe6fb64475583b9e276f3bbdc1, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_09
+        frameType: 5
+        rewards: 2-Landscape-SuperRare,100-Diamond
+      completeText: fus_10
+  - type: 40
+    dataEntry:
+      mascot: {fileID: 21300000, guid: a698036312fe346dc83ec5ec3ffe1b4b, type: 3}
+      mascotInfo: {fileID: 21300000, guid: c545d6a490f2d40e3bc65b72c4313785, type: 3}
+      name: Legend Chaser
+      lockedFrame: {fileID: 21300000, guid: 74f41b6265db941fd8d18438138594b3, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 0f7829ec52d1647d8a861016a97edfdc, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_11
+        frameType: 6
+        rewards: 2-Fish-Epic,2-Landscape-Epic,150-Diamond
+      completeText: fus_12
+  - type: 41
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 49c3c6fba1120423581f4a3cf1539f01, type: 3}
+      mascotInfo: {fileID: 21300000, guid: aedf2bdee093742449be4d21bb9a76a0, type: 3}
+      name: Mythic Ascendant
+      lockedFrame: {fileID: 21300000, guid: be45c92bfebb544e0a5c5eb98413b251, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 9a402f1cf1e804b91b76981b0876143c, type: 3}
+      conditions:
+      - condition: 1
+        desc: fus_13
+        frameType: 7
+        rewards: 1-FishTank-Epic
+      completeText: fus_14
+  - type: 25
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 65d19e49591374602b6dfe99e2e2a5e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+      name: Silver Ascendant
+      lockedFrame: {fileID: 21300000, guid: bebd0c58c6c6c4148aad0423133de643, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 03c39eb1e441248a18e43835c59e14d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: sc_09
+        frameType: 2
+        rewards: 1-FishTank-Common,50-Diamond
+      completeText: sc_10
+  - type: 42
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 65d19e49591374602b6dfe99e2e2a5e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+      name: Golden Champion
+      lockedFrame: {fileID: 21300000, guid: bebd0c58c6c6c4148aad0423133de643, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 03c39eb1e441248a18e43835c59e14d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: sc_11
+        frameType: 3
+        rewards: 1-FishTank-Rare,100-Diamond
+      completeText: sc_12
+  - type: 43
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 65d19e49591374602b6dfe99e2e2a5e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+      name: Platinum Elite
+      lockedFrame: {fileID: 21300000, guid: bebd0c58c6c6c4148aad0423133de643, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 03c39eb1e441248a18e43835c59e14d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: sc_13
+        frameType: 4
+        rewards: 1-FishTank-SuperRare,150-Diamond
+      completeText: sc_14
+  - type: 44
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 65d19e49591374602b6dfe99e2e2a5e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+      name: Diamond Master
+      lockedFrame: {fileID: 21300000, guid: bebd0c58c6c6c4148aad0423133de643, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 03c39eb1e441248a18e43835c59e14d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: sc_15
+        frameType: 5
+        rewards: 1-FishTank-Epic,200-Diamond
+      completeText: sc_16
+  - type: 45
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 65d19e49591374602b6dfe99e2e2a5e3, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+      name: Mega Legend
+      lockedFrame: {fileID: 21300000, guid: bebd0c58c6c6c4148aad0423133de643, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 03c39eb1e441248a18e43835c59e14d7, type: 3}
+      conditions:
+      - condition: 1
+        desc: sc_17
+        frameType: 6
+        rewards: 1-FishTank-Legend,300-Diamond
+      completeText: sc_18
+  - type: 29
+    dataEntry:
+      mascot: {fileID: 21300000, guid: ba8acdb8ff7ce4624a85bb5523abb541, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 3f5f4c74ebfa24c6a953f7a124d7bf47, type: 3}
+      name: Ocean Elite
+      lockedFrame: {fileID: 21300000, guid: 586120f3ebdee4feba3af11cf19d9b73, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: f093fc220e3354f80aee9ef11d074d72, type: 3}
+      conditions:
+      - condition: 1
+        desc: com_00
+        frameType: 3
+        rewards: 4-Fish-Common,2-Landscape-Common,50-Diamond
+      completeText: com_01
+  - type: 46
+    dataEntry:
+      mascot: {fileID: 21300000, guid: ba8acdb8ff7ce4624a85bb5523abb541, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 3f5f4c74ebfa24c6a953f7a124d7bf47, type: 3}
+      name: Abyss Monarch
+      lockedFrame: {fileID: 21300000, guid: 586120f3ebdee4feba3af11cf19d9b73, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: f093fc220e3354f80aee9ef11d074d72, type: 3}
+      conditions:
+      - condition: 1
+        desc: com_02
+        frameType: 4
+        rewards: 1-Fish-Rare,1-Landscape-Rare,100-Diamond
+      completeText: com_03
+  - type: 47
+    dataEntry:
+      mascot: {fileID: 21300000, guid: ba8acdb8ff7ce4624a85bb5523abb541, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 3f5f4c74ebfa24c6a953f7a124d7bf47, type: 3}
+      name: Ocean Sovereign
+      lockedFrame: {fileID: 21300000, guid: 586120f3ebdee4feba3af11cf19d9b73, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: f093fc220e3354f80aee9ef11d074d72, type: 3}
+      conditions:
+      - condition: 1
+        desc: com_04
+        frameType: 6
+        rewards: 2-Fish-Rare,2-Landscape-Rare,200-Diamond
+      completeText: com_05
+  - type: 48
+    dataEntry:
+      mascot: {fileID: 21300000, guid: ba8acdb8ff7ce4624a85bb5523abb541, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 3f5f4c74ebfa24c6a953f7a124d7bf47, type: 3}
+      name: Leviathan King
+      lockedFrame: {fileID: 21300000, guid: 586120f3ebdee4feba3af11cf19d9b73, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: f093fc220e3354f80aee9ef11d074d72, type: 3}
+      conditions:
+      - condition: 1
+        desc: com_06
+        frameType: 7
+        rewards: 1-Fish-SuperRare,1-Landscape-SuperRare,300-Diamond
+      completeText: com_07
+  - type: 36
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 1d44f3e4c703e427cb5b22a310a56404, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 822cbe43eae234f04b88ac0fc053b274, type: 3}
+      name: Manual Engineer
+      lockedFrame: {fileID: 21300000, guid: 613f508a1a38841be85817290ef14287, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: c4f89f6ffb56e423cbb295f55b4b4909, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_44
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_45
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_46
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_47
+        frameType: 4
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_48
+        frameType: 4
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_49
+        frameType: 4
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_50
+  - type: 37
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 8639b725521404906a9f9ce1a5f3d83f, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 8ad9deaab7449437b85a265317c41b86, type: 3}
+      name: Sport Champion
+      lockedFrame: {fileID: 21300000, guid: a8a9ee729959147a0a1ee1a6d6b92fa3, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 518999200fbcc47539ffaa27fc50ca2c, type: 3}
+      conditions:
+      - condition: 1
+        desc: med_51
+        frameType: 0
+        rewards: 2-Fish-Common
+      - condition: 5
+        desc: med_52
+        frameType: 0
+        rewards: 3-Fish-Common
+      - condition: 15
+        desc: med_53
+        frameType: 0
+        rewards: 2-Fish-Common,1-Landscape-Common
+      - condition: 30
+        desc: med_54
+        frameType: 2
+        rewards: 4-Fish-Common,2-Landscape-Common
+      - condition: 50
+        desc: med_55
+        frameType: 2
+        rewards: 2-Fish-Rare,1-Landscape-Rare,20-Diamond
+      - condition: 100
+        desc: med_56
+        frameType: 2
+        rewards: 2-Fish-Epic,1-Landscape-Epic,50-Diamond
+      completeText: med_57
+  - type: 54
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 11216e180aa494eb9afe975f059d8ebf, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 5344412998d0b4c63887913bdee43b30, type: 3}
+      name: Dawn Guardian
+      lockedFrame: {fileID: 21300000, guid: a1a530135cd394483975cfe76b686461, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 5b7d1cb46af8a457187251a2ab7c2e41, type: 3}
+      conditions:
+      - condition: 1
+        desc: hab_00
+        frameType: 5
+        rewards: 2-Fish-Common
+      - condition: 10
+        desc: hab_01
+        frameType: 5
+        rewards: 4-Fish-Common
+      - condition: 30
+        desc: hab_02
+        frameType: 5
+        rewards: 1-Landscape-Rare,50-Diamond
+      - condition: 100
+        desc: hab_03
+        frameType: 5
+        rewards: 1-Fish-Epic,100-Diamond
+      completeText: hab_04
+  - type: 55
+    dataEntry:
+      mascot: {fileID: 21300000, guid: bf30ff2be6a00493fa5ed7c87fe7b078, type: 3}
+      mascotInfo: {fileID: 21300000, guid: ef22a106e98c44e089bda0f6de254b04, type: 3}
+      name: Moon Dreamer
+      lockedFrame: {fileID: 21300000, guid: e0442396f05214b0e97f324c69ff579e, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: e68141af7c2404eaba0f001db0c5bb4a, type: 3}
+      conditions:
+      - condition: 1
+        desc: hab_05
+        frameType: 6
+        rewards: 2-Fish-Common
+      - condition: 10
+        desc: hab_06
+        frameType: 6
+        rewards: 4-Fish-Common
+      - condition: 30
+        desc: hab_07
+        frameType: 6
+        rewards: 1-Landscape-Rare,50-Diamond
+      - condition: 100
+        desc: hab_08
+        frameType: 6
+        rewards: 1-Fish-Epic,100-Diamond
+      completeText: hab_09
+  - type: 56
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 45006a7ec6c9644a89ea794216b06b39, type: 3}
+      mascotInfo: {fileID: 21300000, guid: e2b40100c51744b1e9ef9f0cf094fae4, type: 3}
+      name: Master Of Consistency
+      lockedFrame: {fileID: 21300000, guid: 1493075bf65f84a4e8604ce3aee9926c, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 7f4782547c49e42fcb7cf5ab599c5b78, type: 3}
+      conditions:
+      - condition: 1
+        desc: hab_10
+        frameType: 7
+        rewards: 100-Diamond
+      - condition: 4
+        desc: hab_11
+        frameType: 7
+        rewards: 1-Fish-Rare
+      - condition: 12
+        desc: hab_12
+        frameType: 7
+        rewards: 1-FishTank-Rare
+      - condition: 24
+        desc: hab_13
+        frameType: 7
+        rewards: 1-FishTank-Epic
+      completeText: hab_14
+  - type: 57
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 6d9107ede4d8749e5ac56771155fbfa6, type: 3}
+      mascotInfo: {fileID: 21300000, guid: 3d8e28b04b1cc4af885ca3d90a1bb6ac, type: 3}
+      name: Early Bird
+      lockedFrame: {fileID: 21300000, guid: df0894d394f494dc4a09914751fb6020, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 7c402709b62834fa7aaf4c7c62482762, type: 3}
+      conditions:
+      - condition: 1
+        desc: hab_15
+        frameType: 1
+        rewards: 2-Fish-Common
+      - condition: 10
+        desc: hab_16
+        frameType: 1
+        rewards: 4-Fish-Common
+      - condition: 30
+        desc: hab_17
+        frameType: 1
+        rewards: 1-Fish-Rare,50-Diamond
+      - condition: 100
+        desc: hab_18
+        frameType: 1
+        rewards: 1-Fish-Epic
+      completeText: hab_19
+  - type: 58
+    dataEntry:
+      mascot: {fileID: 21300000, guid: 55b4a812b84554a1aa7cfd6ad69f59f2, type: 3}
+      mascotInfo: {fileID: 21300000, guid: a49f6c7aa216f4f81a5eba4cac10d665, type: 3}
+      name: Night Owl
+      lockedFrame: {fileID: 21300000, guid: 8b814b45f819548059b33498429f602a, type: 3}
+      lockedFrameInfo: {fileID: 21300000, guid: 2e659d2fe69f640f4b9d2b255967c9e6, type: 3}
+      conditions:
+      - condition: 1
+        desc: hab_20
+        frameType: 2
+        rewards: 2-Fish-Common
+      - condition: 10
+        desc: hab_21
+        frameType: 2
+        rewards: 4-Fish-Common
+      - condition: 30
+        desc: hab_22
+        frameType: 2
+        rewards: 1-Fish-Rare,50-Diamond
+      - condition: 100
+        desc: hab_23
+        frameType: 2
+        rewards: 1-Fish-Epic
+      completeText: hab_24

@@ -1,0 +1,12 @@
+{
+    "AllowTestCaloriesWritePermission": false,
+    "SkipTutorial": false,
+    "EnableLeaderboardTest": false,
+    "UseServerTest": false,
+    "Default_language": "en",
+    "FtueVersion": "ftue_v4",
+    "isProd": true,
+
+
+    "EnableAutoBugReporter": false
+}

@@ -1,0 +1,6 @@
+ICON_-_Bubble_Bubbling.png
+size:260,260
+filter:Linear,Linear
+pma:true
+ICON_-_Bubble_Bubbling
+bounds:2,2,256,256

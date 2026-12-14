@@ -1,0 +1,7 @@
+Void_Ray.png
+size:358,322
+filter:Linear,Linear
+pma:true
+Void_Ray
+bounds:2,2,354,318
+offsets:15,33,384,384

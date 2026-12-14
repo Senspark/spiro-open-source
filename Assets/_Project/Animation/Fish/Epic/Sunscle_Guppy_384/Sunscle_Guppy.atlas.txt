@@ -1,0 +1,7 @@
+Sunscle_Guppy.png
+size:366,312
+filter:Linear,Linear
+pma:true
+Sunscle_Guppy
+bounds:2,2,362,308
+offsets:11,38,384,384

@@ -1,0 +1,7 @@
+Thunder_Eal.png
+size:486,134
+filter:Linear,Linear
+pma:true
+Thunder_Eal
+bounds:2,2,482,130
+offsets:15,191,512,512

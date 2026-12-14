@@ -1,0 +1,55 @@
+
+SKELETON.png
+size: 1556, 202
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Icon_Star
+  rotate: false
+  xy: 1490, 136
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Phoenix_Coral_Flame
+  rotate: true
+  xy: 2, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1
+Phoenix_Coral_Flame_F1
+  rotate: true
+  xy: 250, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1
+Phoenix_Coral_Flame_F2
+  rotate: true
+  xy: 498, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1
+Phoenix_Coral_Flame_F3
+  rotate: true
+  xy: 746, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1
+Phoenix_Coral_Flame_F4
+  rotate: true
+  xy: 994, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1
+Phoenix_Coral_Flame_F5
+  rotate: true
+  xy: 1242, 2
+  size: 198, 246
+  orig: 256, 256
+  offset: 29, 5
+  index: -1

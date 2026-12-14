@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 256, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Mini_Shell_128_x_112
+  rotate: false
+  xy: 2, 2
+  size: 128, 112
+  orig: 128, 112
+  offset: 0, 0
+  index: -1

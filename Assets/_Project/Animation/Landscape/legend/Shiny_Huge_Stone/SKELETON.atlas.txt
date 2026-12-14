@@ -1,0 +1,20 @@
+
+SKELETON.png
+size: 276, 198
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Icon_Star
+  rotate: false
+  xy: 250, 172
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+Shiny_Huge_Stone
+  rotate: true
+  xy: 2, 2
+  size: 194, 246
+  orig: 256, 256
+  offset: 31, 5
+  index: -1

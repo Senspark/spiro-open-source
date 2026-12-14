@@ -1,0 +1,7 @@
+Golden_Butterfly_Fish.png
+size:366,348
+filter:Linear,Linear
+pma:true
+Golden_Butterfly_Fish
+bounds:2,2,362,344
+offsets:11,20,384,384

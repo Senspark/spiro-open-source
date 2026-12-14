@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eac5f5eaf6d32493c9b20b06e053e714, type: 3}
+  m_Name: NewsFeedConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Spiro.NewsFeed.NewsFeedConfig
+  likeActiveColor: {r: 0, g: 1, b: 0.651, a: 1}
+  likeInactiveColor: {r: 0.65, g: 0.72, b: 0.85, a: 1}
+  newsTitleColor: {r: 1, g: 0.835, b: 0.42, a: 1}
+  iconEntries:
+  - type: 1
+    icon: {fileID: 21300000, guid: 0884f56a1a8174a6eac9564bd9581d1e, type: 3}
+  - type: 2
+    icon: {fileID: 21300000, guid: 0884f56a1a8174a6eac9564bd9581d1e, type: 3}
+  - type: 3
+    icon: {fileID: 0}
+  - type: 4
+    icon: {fileID: 21300000, guid: af90ce61b7aaa4990a8028ed6730a867, type: 3}
+  - type: 5
+    icon: {fileID: 0}
+  - type: 6
+    icon: {fileID: 0}
+  - type: 7
+    icon: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+  - type: 8
+    icon: {fileID: 21300000, guid: 9b0aca41b6da641c3b0f2b9a791d0300, type: 3}
+  - type: 9
+    icon: {fileID: 21300000, guid: de59cdce81c97483d93f9d7464fd0b2c, type: 3}
+  - type: 10
+    icon: {fileID: 21300000, guid: 775e1b95bea8147f2bc01c317a3d132c, type: 3}

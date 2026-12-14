@@ -1,0 +1,7 @@
+Ice_Crystal_Betta.png
+size:246,222
+filter:Linear,Linear
+pma:true
+Ice_Crystal_Betta
+bounds:2,2,242,218
+offsets:7,19,256,256

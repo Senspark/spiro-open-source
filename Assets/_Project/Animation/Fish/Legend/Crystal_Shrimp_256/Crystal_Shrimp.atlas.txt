@@ -1,0 +1,7 @@
+Crystal_Shrimp.png
+size:246,218
+filter:Linear,Linear
+pma:true
+Crystal_Shrimp
+bounds:2,2,242,214
+offsets:7,21,256,256

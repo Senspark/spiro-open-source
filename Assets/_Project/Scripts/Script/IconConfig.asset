@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4443694c32d9f4aaf9948f4e8f088810, type: 3}
+  m_Name: IconConfig
+  m_EditorClassIdentifier: Assembly-CSharp::IconConfig
+  _entries:
+  - Tab: 0
+    Data:
+      label: Capacity
+      desc: Max Star Cores the Fish Tank can hold
+      icon: {fileID: 5756221721356856324, guid: dd3c20ea01f2a46c0a01d6860cebe431, type: 3}
+  - Tab: 1
+    Data:
+      label: Decor Slot
+      desc: Fish & Landscape capacity
+      icon: {fileID: 1439752985921841432, guid: 1b0a0e57d1c734cb4af9a2f09cc74bb4, type: 3}
+  - Tab: 2
+    Data:
+      label: Bonus Rate
+      desc: Bonus reward when equipped
+      icon: {fileID: 5756221721356856324, guid: dd3c20ea01f2a46c0a01d6860cebe431, type: 3}
+  - Tab: 3
+    Data:
+      label: Decor Weight
+      desc: Fish Tank space used
+      icon: {fileID: 4083941129785747162, guid: fee698f5ae06a471e9217e0760fe3e0d, type: 3}
+  - Tab: 4
+    Data:
+      label: Energy
+      desc: Energy granted when equipped
+      icon: {fileID: -397063501290637687, guid: 1d7324b3d66534faf9c9a46199291ac8, type: 3}
+  - Tab: 5
+    Data:
+      label: Bounce
+      desc: Energy recovery time reduction
+      icon: {fileID: -8000960704657210270, guid: a6aabf2fc819444058a614eccf811e53, type: 3}
+  - Tab: 6
+    Data:
+      label: Fish Size
+      desc: 
+      icon: {fileID: 21300000, guid: 8f3eea156668e482ea3a7bd09fbe4c37, type: 3}
+  - Tab: 7
+    Data:
+      label: Fish Tank
+      desc: 
+      icon: {fileID: 21300000, guid: 6d81c931d82f846ab8c769a73611f9ae, type: 3}
+  - Tab: 8
+    Data:
+      label: Fish
+      desc: 
+      icon: {fileID: 21300000, guid: 8f3eea156668e482ea3a7bd09fbe4c37, type: 3}
+  - Tab: 9
+    Data:
+      label: Landscape
+      desc: 
+      icon: {fileID: 21300000, guid: f948bf0cf67a042bd96619780fbda610, type: 3}
+  - Tab: 10
+    Data:
+      label: Box Fish Tank
+      desc: 
+      icon: {fileID: 21300000, guid: 5ed451b0c24204fd3a74eb88917687d7, type: 3}
+  - Tab: 11
+    Data:
+      label: Box Fish & Landscape
+      desc: 
+      icon: {fileID: 21300000, guid: f7224baabbebd4860bcbe76a994789a0, type: 3}
+  - Tab: 12
+    Data:
+      label: Diamond
+      desc: 
+      icon: {fileID: -4193103072154739754, guid: c5e25567f0cae4fb89d4c4e73bc3f6b9, type: 3}
+  - Tab: 13
+    Data:
+      label: ZenPoint
+      desc: 
+      icon: {fileID: 9216034072715313252, guid: a313b30d41c60483783fdfe22439e213, type: 3}
+  - Tab: 14
+    Data:
+      label: StarCore
+      desc: 
+      icon: {fileID: 5756221721356856324, guid: dd3c20ea01f2a46c0a01d6860cebe431, type: 3}
+  - Tab: 15
+    Data:
+      label: Streak Freeze
+      desc: 
+      icon: {fileID: 21300000, guid: 396ea106270dc40f7b37b64a859f484b, type: 3}

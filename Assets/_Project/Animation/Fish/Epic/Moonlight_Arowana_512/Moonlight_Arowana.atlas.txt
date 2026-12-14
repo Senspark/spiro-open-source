@@ -1,0 +1,7 @@
+Moonlight_Arowana.png
+size:486,238
+filter:Linear,Linear
+pma:true
+Moonlight_Arowana
+bounds:2,2,482,234
+offsets:15,139,512,512

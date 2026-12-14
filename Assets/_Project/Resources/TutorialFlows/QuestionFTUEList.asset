@@ -1,0 +1,297 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee66c417cee0143899d52c6d4641da8c, type: 3}
+  m_Name: QuestionFTUEList
+  m_EditorClassIdentifier: Assembly-CSharp::Spiro.Tutorial.NewFlow.Data.QuestionFTUEListSO
+  questions:
+  - questionID: Q01
+    questionKey: what_brings_you_to_zenfish
+    questionText: What brings you to Zen Fish?
+    dataCategory: Primary Purpose
+    isMultiSelect: 0
+    options:
+    - optionID: P01
+      optionKey: relax_unwind
+      optionText: Relax & unwind
+      durationValue: 0
+      icon: {fileID: 21300000, guid: ac3128932c4f04cc1a629d2c79d6891d, type: 3}
+      calmPoints: 2
+      relaxPoints: 5
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: P02
+      optionKey: focus_concentrate
+      optionText: Focus & concentrate
+      durationValue: 0
+      icon: {fileID: 21300000, guid: d5a421809e40a4e42ad8de1a90a65a5e, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 5
+      sleepPoints: 0
+    - optionID: P03
+      optionKey: find_inner_calm
+      optionText: Find inner calm
+      durationValue: 0
+      icon: {fileID: 21300000, guid: db4da92388b374279a2e5239be8494ef, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: P04
+      optionKey: sleep_rest
+      optionText: Sleep & rest
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 44b471324310e4d309016e67847b718e, type: 3}
+      calmPoints: 2
+      relaxPoints: 2
+      focusPoints: 0
+      sleepPoints: 5
+    - optionID: P05
+      optionKey: clear_my_mind
+      optionText: Clear my mind
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 5bf22d670b1134586b20ea54a179969a, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: P06
+      optionKey: take_a_break
+      optionText: Take a break
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 8aedc4c4eb6044682a5e0481d3951ed3, type: 3}
+      calmPoints: 4
+      relaxPoints: 3
+      focusPoints: 0
+      sleepPoints: 0
+  - questionID: Q02
+    questionKey: what_are_you_doing_right_now
+    questionText: What are you doing right now?
+    dataCategory: Current Activity
+    isMultiSelect: 0
+    options:
+    - optionID: A01
+      optionKey: working
+      optionText: Working
+      durationValue: 0
+      icon: {fileID: 21300000, guid: de5b818e9ca3a4ab4ae42e0448e573e3, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 3
+      sleepPoints: 0
+    - optionID: A02
+      optionKey: studying
+      optionText: Studying
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 380800316b775465c8df00b6aa3bcb2c, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 3
+      sleepPoints: 0
+    - optionID: A03
+      optionKey: reading
+      optionText: Reading
+      durationValue: 0
+      icon: {fileID: 21300000, guid: db4da92388b374279a2e5239be8494ef, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: A04
+      optionKey: winding_down
+      optionText: Winding down
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 78d68e34017864d5a95abdb5687971b3, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: A05
+      optionKey: resting
+      optionText: Resting
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 33055aa9cbaf74eec87a67e4e971815f, type: 3}
+      calmPoints: 2
+      relaxPoints: 2
+      focusPoints: 0
+      sleepPoints: 2
+    - optionID: A06
+      optionKey: getting_ready_for_bed
+      optionText: Getting ready for bed
+      durationValue: 0
+      icon: {fileID: 21300000, guid: e94334f6a5bf7473d9a0e636c55e5bc6, type: 3}
+      calmPoints: 1
+      relaxPoints: 1
+      focusPoints: 0
+      sleepPoints: 5
+    - optionID: A07
+      optionKey: taking_a_break
+      optionText: Taking a break
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 5ec27ac11b6fd40daad14a0a45c45ea4, type: 3}
+      calmPoints: 3
+      relaxPoints: 2
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: A08
+      optionKey: just_exploring
+      optionText: Just exploring
+      durationValue: 0
+      icon: {fileID: 21300000, guid: a269b73473cf24376b5d4888f3537ce5, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+  - questionID: Q03
+    questionKey: how_are_you_feeling_today
+    questionText: How are you feeling today?
+    dataCategory: Current State
+    isMultiSelect: 0
+    options:
+    - optionID: S01
+      optionKey: good
+      optionText: Good
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 8460e4440ad93453fb487eb1bc544be9, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: S02
+      optionKey: calm
+      optionText: Calm
+      durationValue: 0
+      icon: {fileID: 21300000, guid: ac3128932c4f04cc1a629d2c79d6891d, type: 3}
+      calmPoints: 2
+      relaxPoints: 1
+      focusPoints: 0
+      sleepPoints: 1
+    - optionID: S03
+      optionKey: tired
+      optionText: Tired
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 254b7fae9d15c4924a916ca1cf6e022e, type: 3}
+      calmPoints: 1
+      relaxPoints: 2
+      focusPoints: 0
+      sleepPoints: 3
+    - optionID: S04
+      optionKey: stressed
+      optionText: Stressed
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 2b5a22145f0094c19adeb34d241b94f2, type: 3}
+      calmPoints: 3
+      relaxPoints: 3
+      focusPoints: 1
+      sleepPoints: 1
+    - optionID: S05
+      optionKey: restless
+      optionText: Restless
+      durationValue: 0
+      icon: {fileID: 21300000, guid: efb6c618be07340d38cc5c913bf9cd63, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 1
+      sleepPoints: 0
+    - optionID: S06
+      optionKey: my_mind_is_busy
+      optionText: My mind is busy
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 90c57372d5fef4f61b0c3898342d37b0, type: 3}
+      calmPoints: 2
+      relaxPoints: 2
+      focusPoints: 2
+      sleepPoints: 1
+  - questionID: Q04
+    questionKey: what_kind_of_experience_do_you_enjoy
+    questionText: What kind of experience do you enjoy?
+    dataCategory: Experience Preference
+    isMultiSelect: 0
+    options:
+    - optionID: E01
+      optionKey: calm_gentle
+      optionText: Calm & gentle
+      durationValue: 0
+      icon: {fileID: 21300000, guid: d006ef744e29a4e7d80e203a45fe36a9, type: 3}
+      calmPoints: 3
+      relaxPoints: 2
+      focusPoints: 0
+      sleepPoints: 1
+    - optionID: E02
+      optionKey: focused_steady
+      optionText: Focused & steady
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 1b1df836b2c2049f39855e226d6133a8, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 3
+      sleepPoints: 0
+    - optionID: E03
+      optionKey: light_refreshing
+      optionText: Light & refreshing
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 327a56eb0a7904a85abbd29e97e2f015, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: E04
+      optionKey: slow_soothing
+      optionText: Slow & soothing
+      durationValue: 0
+      icon: {fileID: 21300000, guid: 20a6e1106c7114d22b7454f8124b5ba0, type: 3}
+      calmPoints: 2
+      relaxPoints: 3
+      focusPoints: 0
+      sleepPoints: 3
+  - questionID: Q05
+    questionKey: how_much_time_do_you_have
+    questionText: How much time do you have?
+    dataCategory: Session Duration
+    isMultiSelect: 0
+    options:
+    - optionID: D01
+      optionKey: duration
+      optionText: 5 minutes
+      durationValue: 5
+      icon: {fileID: 21300000, guid: b1f1afa35642c4fad934703c0e560646, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: D02
+      optionKey: duration
+      optionText: 10 minutes
+      durationValue: 10
+      icon: {fileID: 21300000, guid: b1f1afa35642c4fad934703c0e560646, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: D03
+      optionKey: duration
+      optionText: 15 minutes
+      durationValue: 15
+      icon: {fileID: 21300000, guid: b1f1afa35642c4fad934703c0e560646, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0
+    - optionID: D04
+      optionKey: duration
+      optionText: 20+ minutes
+      durationValue: 20
+      icon: {fileID: 21300000, guid: b1f1afa35642c4fad934703c0e560646, type: 3}
+      calmPoints: 0
+      relaxPoints: 0
+      focusPoints: 0
+      sleepPoints: 0

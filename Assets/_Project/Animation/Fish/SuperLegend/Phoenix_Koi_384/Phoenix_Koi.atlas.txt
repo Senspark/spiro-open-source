@@ -1,0 +1,7 @@
+Phoenix_Koi.png
+size:366,348
+filter:Linear,Linear
+pma:true
+Phoenix_Koi
+bounds:2,2,362,344
+offsets:11,20,384,384

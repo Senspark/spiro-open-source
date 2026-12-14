@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 256, 232
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR04_brain_coral_002_EXPORT_256x240
+  rotate: false
+  xy: 2, 2
+  size: 252, 228
+  orig: 256, 240
+  offset: 2, 6
+  index: -1

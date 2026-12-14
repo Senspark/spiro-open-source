@@ -1,0 +1,7 @@
+Spirit_Catfish.png
+size:366,318
+filter:Linear,Linear
+pma:true
+Spirit_Catfish
+bounds:2,2,362,314
+offsets:11,35,384,384

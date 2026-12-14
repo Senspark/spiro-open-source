@@ -1,0 +1,20 @@
+
+SKELETON.png
+size: 316, 226
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Icon_Star
+  rotate: false
+  xy: 250, 160
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Mini_Waterall_02
+  rotate: false
+  xy: 2, 2
+  size: 246, 222
+  orig: 256, 256
+  offset: 5, 17
+  index: -1

@@ -1,0 +1,685 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37e867479db9d4ce7a8c98c052b71ebe, type: 3}
+  m_Name: NotificationData
+  m_EditorClassIdentifier: Assembly-CSharp::Spiro.Notification.NotificationConfig
+  categories:
+  - categoryName: Gameplay
+    triggers:
+    - id: mode_calm
+      triggerCondition: 'Mode: Calm'
+      isFixedTime: 1
+      fixedHour: 19
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 24
+      maxTriggers: 0
+      messages:
+      - title: "A calm moment is waiting \U0001F33F"
+        description: Take a little time for yourself today.
+        emotion: Caring
+      - title: "Your peaceful moment awaits. \U0001F64F"
+        description: Let's make some time for calm today.
+        emotion: Calm
+      - title: "Ready to Slow Down? \U0001F33F"
+        description: Let's take a quiet moment together.
+        emotion: Playful
+      - title: "Need a little peace today? \U0001F33F"
+        description: Calm is always here when you need it.
+        emotion: Caring
+      characterName: Lahm
+      iconName: 
+    - id: mode_focus
+      triggerCondition: 'Mode: Focus'
+      isFixedTime: 1
+      fixedHour: 8
+      fixedMinute: 30
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 24
+      maxTriggers: 0
+      messages:
+      - title: "Ready to Focus? \U0001F3AF"
+        description: Take a few minutes to settle your mind and sharpen your focus.
+        emotion: Playful
+      - title: "Time to Get in the Zone \U0001F3AF"
+        description: Block out the noise and get into your flow
+        emotion: Playful
+      - title: "Find Your Focus \u2728"
+        description: Steady sounds, a clear mind, and time to get things done.
+        emotion: Excited
+      - title: "Lock In Your Focus \U0001F3AF"
+        description: Tune out distractions and get into your flow.
+        emotion: Calm
+      characterName: Lahm
+      iconName: 
+    - id: mode_sleep
+      triggerCondition: 'Mode: Sleep'
+      isFixedTime: 1
+      fixedHour: 21
+      fixedMinute: 30
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 24
+      maxTriggers: 0
+      messages:
+      - title: "Time to Wind Down \U0001F319"
+        description: Slow your breathing, relax your mind, and prepare for a restful
+          night.
+        emotion: Calm
+      - title: "Ready for Sleep? \U0001F319"
+        description: Let go of the day and ease into a peaceful night.
+        emotion: Caring
+      - title: "A Peaceful Night Awaits \u2728"
+        description: Slow down and let your mind settle before bed.
+        emotion: Calm
+      - title: "Time to Rest \U0001F4A4"
+        description: Close out the day with a few quiet moments for yourself.
+        emotion: Caring
+      characterName: Lahm
+      iconName: 
+    - id: mode_relax
+      triggerCondition: 'Mode: Relax'
+      isFixedTime: 1
+      fixedHour: 15
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 24
+      maxTriggers: 0
+      messages:
+      - title: "Need a Little Break? \U0001F33F"
+        description: Take a few minutes to relax and give your mind a break.
+        emotion: Caring
+      - title: "Take It Easy \u2728"
+        description: Slow down and enjoy a few peaceful moments.
+        emotion: Calm
+      - title: "Give Your Mind a Break \U0001F64F"
+        description: Step away for a moment and let your mind relax.
+        emotion: Playful
+      - title: "A Little Time to Relax \U0001F33F"
+        description: Take a breath, slow down, and enjoy the moment.
+        emotion: Calm
+      characterName: Lahm
+      iconName: 
+    - id: mode_sport
+      triggerCondition: 'Mode: Sport'
+      isFixedTime: 1
+      fixedHour: 17
+      fixedMinute: 30
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 24
+      maxTriggers: 0
+      messages:
+      - title: "Time to Get Moving! \U0001F6B6"
+        description: Put on your favorite sounds and enjoy your walk.
+        emotion: Excited
+      - title: "Take a Walk with Good Vibes \U0001F3B5"
+        description: Get moving, enjoy the sounds, and make your walk feel lighter.
+        emotion: Playful
+      - title: "Let's Move! \U0001F3B5"
+        description: Turn up the energy and enjoy a refreshing walk.
+        emotion: Excited
+      - title: "Your Walk Starts Here \U0001F6B6"
+        description: Put on some energizing sounds and enjoy the journey.
+        emotion: Playful
+      characterName: Lahm
+      iconName: 
+  - categoryName: Decor
+    triggers:
+    - id: decor_empty_tank
+      triggerCondition: "B\u1EC3 ch\u01B0a c\xF3 b\u1EA5t k\u1EF3 c\xE1 ho\u1EB7c
+        ti\u1EC3u c\u1EA3nh n\xE0o."
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 6
+      repeatDelayHoursMin: 24
+      repeatDelayHoursMax: 48
+      maxTriggers: 1
+      messages:
+      - title: "Your tank looks a little lonely... \U0001F440"
+        description: "Let's give it some life! \U0001F41F"
+        emotion: Playful
+      - title: "A blank tank is a blank canvas! \u2728"
+        description: Let's start decorating!
+        emotion: Excited
+      - title: "Something's missing here... \U0001F914"
+        description: "Oh right \u2014 fish and decorations!"
+        emotion: Playful
+      - title: "Your tank is waiting... \U0001F440"
+        description: "Let's make it feel like home! \U0001F41F"
+        emotion: Happy
+      - title: "We have a whole tank to fill! \u2728"
+        description: Let's see what we can create.
+        emotion: Excited
+      - title: "It's looking a little empty... \U0001F614"
+        description: Time to add some personality!
+        emotion: Playful
+      characterName: Justin
+      iconName: 
+    - id: decor_not_full
+      triggerCondition: "B\u1EC3 \u0111\xE3 c\xF3 c\xE1/ti\u1EC3u c\u1EA3nh nh\u01B0ng
+        ch\u01B0a \u0111\u01B0\u1EE3c trang tr\xED \u0111\u1EA7y \u0111\u1EE7."
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 24
+      repeatDelayHoursMin: 72
+      repeatDelayHoursMax: 168
+      maxTriggers: 0
+      messages:
+      - title: "Your tank is coming together! \u2728"
+        description: But there's still room for more!
+        emotion: Excited
+      - title: "Looking good so far! \U0001F440"
+        description: Let's add a few more touches.
+        emotion: Proud
+      - title: "We're not done yet! \u2728"
+        description: There are still spots waiting for something special.
+        emotion: Playful
+      - title: "I think we have room for more! \U0001F41F"
+        description: Let's make this tank even better.
+        emotion: Excited
+      - title: "Nice start! \U0001F33F"
+        description: Just a few more touches to complete your tank.
+        emotion: Proud
+      - title: "Hmm... something's still missing. \U0001F914"
+        description: You've got some rare goodies hiding in your inventory.
+        emotion: Playful
+      characterName: Justin
+      iconName: 
+    - id: decor_rare_unused
+      triggerCondition: "User \u0111ang s\u1EED d\u1EE5ng item rarity th\u1EA5p trong
+        khi c\xF3 item rarity cao."
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 6
+      repeatDelayHoursMin: 48
+      repeatDelayHoursMax: 120
+      maxTriggers: 0
+      messages:
+      - title: "Psst... \U0001F440"
+        description: You've got some rare goodies hiding in your inventory.
+        emotion: Playful
+      - title: "I spotted something special! \u2728"
+        description: You have some higher-rarity pieces waiting to shine.
+        emotion: Excited
+      - title: "You've been hiding the good stuff! \U0001F614"
+        description: Why not give those rare pieces a spot?
+        emotion: Playful
+      - title: "Your collection has some gems! \U0001F48E"
+        description: Let's see how they look in your tank.
+        emotion: Excited
+      - title: "Ready for an upgrade? \u2728"
+        description: Some of your rare pieces might look amazing here!
+        emotion: Excited
+      - title: "Don't forget about your rare finds! \U0001F440"
+        description: They deserve a spot in the tank too!
+        emotion: Playful
+      characterName: Justin
+      iconName: 
+    - id: decor_no_change_long_time
+      triggerCondition: "User kh\xF4ng thay \u0111\u1ED5i decor trong th\u1EDDi gian
+        d\xE0i (14, 21, 30 ng\xE0y)."
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 336
+      repeatDelayHoursMin: 168
+      repeatDelayHoursMax: 216
+      maxTriggers: 3
+      messages:
+      - title: "Same look again? \U0001F440"
+        description: I think your tank is ready for a makeover!
+        emotion: Playful
+      - title: "Your tank deserves something new! \u2728"
+        description: Let's find a fresh look for it.
+        emotion: Excited
+      - title: "It's been a while... \U0001F914"
+        description: How about giving your tank a little refresh?
+        emotion: Playful
+      - title: "Ready to shake things up? \U0001F41F"
+        description: Let's try something new!
+        emotion: Excited
+      - title: "I think we're due for a change! \U0001F440"
+        description: Maybe it's time to discover some new pieces.
+        emotion: Playful
+      - title: "Still loving the same setup? \U0001F614"
+        description: "Let's see what the next gacha brings! \u2728"
+        emotion: Playful
+      - title: "Your tank could use a new touch! \U0001F33F"
+        description: Try your luck and discover something new.
+        emotion: Excited
+      characterName: Justin
+      iconName: 
+  - categoryName: Streak
+    triggers:
+    - id: streak_not_played_2000
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 20
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Don't break the flow! \U0001F525"
+        description: One meditation is all it takes to keep your {X}-day streak alive.
+        emotion: 
+      - title: "Your Streak Is Waiting \U0001F9D8"
+        description: Take a moment to keep your {X}-day streak going.
+        emotion: 
+      - title: "Still have time today. \U0001F9D8"
+        description: Your streak isn't gone yet.
+        emotion: 
+      - title: "Hey... your streak needs you. \U0001F97A"
+        description: One peaceful moment is all it takes.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: streak_not_played_2300
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 23
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Your Streak Is Waiting! \U0001F525"
+        description: One meditation is all it takes to keep it going.
+        emotion: 
+      - title: "It's Getting Late\u2026 \U0001F319"
+        description: Keep your {X}-day streak alive with one meditation.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: streak_lost_0630
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 6
+      fixedMinute: 30
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Come Back to Zen \U0001F9D8"
+        description: Your streak has ended. Start a new one today!
+        emotion: 
+      - title: "A New Journey Begins \U0001F331"
+        description: Your next streak starts with one meditation.
+        emotion: 
+      - title: "Your Streak Is Looking at You \U0001F440"
+        description: Yesterday is behind you. Ready for a new streak?
+        emotion: 
+      - title: "Ready for a Fresh Start? \u2728"
+        description: One meditation is all it takes to begin again.
+        emotion: 
+      characterName: 
+      iconName: 
+  - categoryName: Leaderboard
+    triggers:
+    - id: leaderboard_overtaken
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 20
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "You've Been Overtaken! \U0001F440"
+        description: '{Username} just moved ahead of you.'
+        emotion: 
+      - title: "Your Rank Drifted Down \U0001F30A"
+        description: '{Username} just moved ahead. Time to climb back up?'
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: leaderboard_close_to_rank
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 20
+      fixedMinute: 30
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "You're Almost There! \U0001F525"
+        description: Only {X} Star Cores separate you from #{Rank}.
+        emotion: 
+      - title: "So Close to #{Rank}! \U0001F3C6"
+        description: Just {X} Star Cores to go!
+        emotion: 
+      - title: "Can You Take #{Rank}? \U0001F525"
+        description: You only need {X} more Star Cores.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: season_started
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 8
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 1
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "A New Season Begins! \U0001F3C6"
+        description: A new Star Core leaderboard season has started. Time to climb!
+        emotion: 
+      - title: "A New Journey Begins \U0001F33F"
+        description: A new Star Core season has started. Find your place on the leaderboard.
+        emotion: 
+      - title: "Ready for a New Challenge? \U0001F525"
+        description: A new leaderboard season has begun. How high can you climb?
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: season_ending_tomorrow
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 20
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 26
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Leaderboard Ends Tomorrow! \u23F0"
+        description: There's still time to climb the ranks!
+        emotion: 
+      - title: "One More Day to Climb! \U0001F525"
+        description: Make your final push before the season ends.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: season_ending_today
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 8
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 27
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Last Day to Climb! \U0001F3C6"
+        description: Make your final push before the season ends!
+        emotion: 
+      - title: "Final Day! \U0001F525"
+        description: Your last chance to improve your rank this season.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: season_ended
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Season Complete! \U0001F3C6"
+        description: You finished #{Rank}! Come claim your reward.
+        emotion: 
+      characterName: 
+      iconName: 
+  - categoryName: Reward
+    triggers:
+    - id: walking_reward_ready
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Your Walking Reward Is Ready! \U0001F381"
+        description: You've reached your step goal. Come claim your reward!
+        emotion: 
+      - title: "You Did It! \U0001F6B6"
+        description: Your walking reward is ready. Come grab it!
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: walking_reward_forgotten
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 21
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Don't Forget Your Reward! \U0001F381"
+        description: Your walking reward is still waiting for you.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: starcore_reward_ready
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Star Core Goal Complete! \u2B50"
+        description: Your reward is ready to claim!
+        emotion: 
+      - title: "You've Got a Reward Waiting! \u2B50"
+        description: You've collected enough Star Cores. Come claim it!
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: starcore_reward_forgotten
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 21
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Your Reward Is Still Waiting! \U0001F381"
+        description: Come back and claim your Star Core reward.
+        emotion: 
+      characterName: 
+      iconName: 
+  - categoryName: ReEngagement
+    triggers:
+    - id: reengagement_2_days
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 6
+      fixedMinute: 30
+      fixedDaysOffset: 2
+      fixedDayOfMonth: 0
+      firstDelayHours: 48
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Come Back to Zen! \U0001F9D8"
+        description: Come back and continue your Zen journey!
+        emotion: 
+      - title: "Your Zen Journey Awaits \U0001F33F"
+        description: Come back and take a peaceful moment for yourself.
+        emotion: 
+      - title: "Your Fish Are Waiting! \U0001F420"
+        description: Come back and spend some time with your Fish Tank.
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: reengagement_5_days
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 6
+      fixedMinute: 30
+      fixedDaysOffset: 5
+      fixedDayOfMonth: 0
+      firstDelayHours: 120
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "It\u2019s Been a While \U0001F33F"
+        description: Come back and take a moment for yourself.
+        emotion: 
+      - title: "We Missed You \U0001F420"
+        description: "Come back and see what\u2019s waiting in your Fish Tank."
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: reengagement_7_days
+      triggerCondition: 
+      isFixedTime: 1
+      fixedHour: 6
+      fixedMinute: 30
+      fixedDaysOffset: 7
+      fixedDayOfMonth: 0
+      firstDelayHours: 168
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "Ready to Come Back? \U0001F9D8"
+        description: Start a fresh Zen journey today.
+        emotion: 
+      - title: "Your Fish Still Remember You \U0001F420"
+        description: Come back and see how your Fish Tank is doing.
+        emotion: 
+      characterName: 
+      iconName: 
+  - categoryName: Achievement
+    triggers:
+    - id: achievement_unlocked
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "\U0001F3C6 Achievement Unlocked!"
+        description: You reached {Achievement Name}!
+        emotion: 
+      - title: "\U0001F389 Look What You Did!"
+        description: You just reached {Achievement Name}!
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: milestone_reached
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "\U0001F9D8 A New Milestone Reached"
+        description: You've reached {Achievement Name}. Keep going!
+        emotion: 
+      - title: "\U0001F3C6 Another Milestone Complete!"
+        description: You've completed {X} meditation sessions!
+        emotion: 
+      characterName: 
+      iconName: 
+    - id: achievement_special
+      triggerCondition: 
+      isFixedTime: 0
+      fixedHour: 0
+      fixedMinute: 0
+      fixedDaysOffset: 0
+      fixedDayOfMonth: 0
+      firstDelayHours: 0
+      repeatDelayHoursMin: 0
+      repeatDelayHoursMax: 0
+      maxTriggers: 0
+      messages:
+      - title: "\u2728 You Did Something Special!"
+        description: You unlocked {Achievement Name}!
+        emotion: 
+      characterName: 
+      iconName: 
+  CloseToNextRankThreshold: 10

@@ -1,0 +1,7 @@
+Lotus_Carp.png
+size:366,306
+filter:Linear,Linear
+pma:true
+Lotus_Carp
+bounds:2,2,362,302
+offsets:11,41,384,384

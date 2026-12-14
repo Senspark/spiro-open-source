@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 257, 228
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR06_tube_coral_002_EXPORT_256x224
+  rotate: false
+  xy: 2, 2
+  size: 253, 224
+  orig: 256, 224
+  offset: 2, 0
+  index: -1

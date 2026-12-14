@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 256, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Kelp_Leaf_064_x_128
+  rotate: true
+  xy: 2, 2
+  size: 64, 128
+  orig: 64, 128
+  offset: 0, 0
+  index: -1

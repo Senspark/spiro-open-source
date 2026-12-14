@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 256, 200
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CR09_plate_coral_002_EXPORT_256x208
+  rotate: false
+  xy: 2, 2
+  size: 252, 196
+  orig: 256, 208
+  offset: 2, 6
+  index: -1

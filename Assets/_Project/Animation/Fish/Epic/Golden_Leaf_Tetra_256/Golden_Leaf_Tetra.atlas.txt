@@ -1,0 +1,7 @@
+Golden_Leaf_Tetra.png
+size:246,222
+filter:Linear,Linear
+pma:true
+Golden_Leaf_Tetra
+bounds:2,2,242,218
+offsets:7,19,256,256

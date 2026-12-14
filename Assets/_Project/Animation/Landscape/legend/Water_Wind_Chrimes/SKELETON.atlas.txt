@@ -1,0 +1,13 @@
+
+SKELETON.png
+size: 154, 250
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Water_Wind_Chimes
+  rotate: false
+  xy: 2, 2
+  size: 150, 246
+  orig: 256, 256
+  offset: 53, 5
+  index: -1

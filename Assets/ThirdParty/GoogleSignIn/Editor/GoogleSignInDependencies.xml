@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<dependencies>
+  <!-- See https://github.com/googlesamples/unity-jar-resolver#usage for
+    how to configure dependencies -->
+  <androidPackages>
+    <!--
+      Pinned to 21.6.0 (was "16+", which resolved to the 2018 build 16.0.1).
+      16.0.1's SignInHubActivity.onCreate does getIntent().getAction().equals(...) with the
+      action as the receiver, so an Activity re-created with an action-less Intent NPEs before
+      it can bail out (Crashlytics: SignInHubActivity.onCreate -> NullPointerException on
+      String.equals). Google added an explicit `if (action == null) { finish with
+      SIGN_IN_FAILED }` guard in 19.2.0, so any version >= 19.2.0 fixes it.
+
+      21.6.0 is the newest version we can take: 22.0.0 DELETES GoogleSignInApi,
+      GoogleSignInResult and Auth.GOOGLE_SIGN_IN_API / Auth.GoogleSignInApi, all of which the
+      prebuilt google-signin-support-1.0.4.aar calls - upgrading that far would turn this crash
+      into a NoClassDefFoundError. Do not bump to 22.x without replacing the Unity
+      GoogleSignIn plugin (Credential Manager). 21.6.0 needs minSdk 23; ours is 26.
+      See Assets/_Project/Plan/android_restore_after_process_death_crashes.md (crash #5).
+    -->
+    <androidPackage spec="com.google.android.gms:play-services-auth:21.6.0">
+      <androidSdkPackageIds>
+        <androidSdkPackageId>extra-google-m2repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+    </androidPackage>
+  </androidPackages>
+
+  <!-- iOS Cocoapod dependencies can be specified by each iosPod element. -->
+  <iosPods>
+    <iosPod name="GoogleSignIn" version=">= 4.0.2" bitcodeEnabled="false"
+        minTargetSdk="6.0">
+    </iosPod>
+  </iosPods>
+</dependencies>

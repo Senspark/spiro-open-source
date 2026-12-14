@@ -1,0 +1,7 @@
+Dragon_Carp.png
+size:366,324
+filter:Linear,Linear
+pma:true
+Dragon_Carp
+bounds:2,2,362,320
+offsets:11,32,384,384

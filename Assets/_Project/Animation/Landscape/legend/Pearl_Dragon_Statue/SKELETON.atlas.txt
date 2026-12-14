@@ -1,0 +1,62 @@
+
+SKELETON.png
+size: 1556, 170
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Icon_Star
+  rotate: false
+  xy: 1490, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Pearl_Dragon_Statue_02
+  rotate: true
+  xy: 250, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-00
+  rotate: true
+  xy: 250, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-01
+  rotate: true
+  xy: 498, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-02
+  rotate: true
+  xy: 746, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-03
+  rotate: true
+  xy: 2, 2
+  size: 166, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-04
+  rotate: true
+  xy: 994, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1
+Pearl_Dragon_Statue_02_P-01-05
+  rotate: true
+  xy: 1242, 3
+  size: 165, 246
+  orig: 256, 256
+  offset: 45, 5
+  index: -1

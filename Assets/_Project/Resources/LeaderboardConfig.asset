@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e5a39ddfeb314373ad84d131e28257f, type: 3}
+  m_Name: LeaderboardConfig
+  m_EditorClassIdentifier: Assembly-CSharp::LeaderboardConfig
+  _entries:
+  - League: 0
+    Data:
+      Desc: From 0 to 1000 Star Core
+      CrownIcon: {fileID: 21300000, guid: 9c2ec718a66504f1a9e61ed9d4e4f5c8, type: 3}
+      MinStarCore: 0
+      achievementIcon: {fileID: 21300000, guid: f2d05cd4f30ed480aa12ac025e080989, type: 3}
+  - League: 1
+    Data:
+      Desc: From > 1000 to 5000 Star Core
+      CrownIcon: {fileID: 21300000, guid: 0f0bf62c4ede84bc08b5dffcd3312f48, type: 3}
+      MinStarCore: 1000
+      achievementIcon: {fileID: 21300000, guid: 75a2417c4d7fe4084bbf7e4f07ccb7c3, type: 3}
+  - League: 2
+    Data:
+      Desc: From > 5000 to 10,000 Star Core
+      CrownIcon: {fileID: 21300000, guid: f124adeca89a74578a6d36f5660a7d95, type: 3}
+      MinStarCore: 5000
+      achievementIcon: {fileID: 21300000, guid: d1eeaff3803664fb6b64e4948dfb48b8, type: 3}
+  - League: 3
+    Data:
+      Desc: From > 10,000 to 50,000 Star Core
+      CrownIcon: {fileID: 21300000, guid: d8a2d0b12f51348648296c7f5ce581e0, type: 3}
+      MinStarCore: 10000
+      achievementIcon: {fileID: 21300000, guid: 7e3672aedb1b5469b8bf1e1370091eb6, type: 3}
+  - League: 4
+    Data:
+      Desc: From > 50,000 to 150,000 Star Core
+      CrownIcon: {fileID: 21300000, guid: 320dadf0b47f24480b4e0d2f813bf791, type: 3}
+      MinStarCore: 50000
+      achievementIcon: {fileID: 21300000, guid: c3309193ec8394598b8d51196df36ccc, type: 3}
+  - League: 5
+    Data:
+      Desc: Over > 150,000 Star Core
+      CrownIcon: {fileID: 21300000, guid: b98948d266271490fa54c6bcc83b3850, type: 3}
+      MinStarCore: 150000
+      achievementIcon: {fileID: 21300000, guid: e164f9ae8466d44eb8dd97bc137d284d, type: 3}
